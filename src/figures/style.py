@@ -272,7 +272,7 @@ def save_manuscript(fig: plt.Figure, name: str,
     MANUSCRIPT_DIR.mkdir(parents=True, exist_ok=True)
     pdf = MANUSCRIPT_DIR / f"{name}.pdf"
     png = MANUSCRIPT_DIR / f"{name}.png"
-    fig.savefig(pdf, metadata={"CreationDate": None})
+    fig.savefig(pdf, dpi=600, metadata={"CreationDate": None})
     fig.savefig(png, dpi=600)
     if name in main_text_figures():
         VENUE_MIRROR_DIR.mkdir(parents=True, exist_ok=True)
