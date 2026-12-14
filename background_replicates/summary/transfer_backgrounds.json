@@ -1,0 +1,23 @@
+{
+ "_about": "Other 2D background draws of the 1D-2D transfer check, noise keys and sections unchanged; scripts/preprint_background/transfer_backgrounds.py.",
+ "control_reproduces_results_csv": true,
+ "n_backgrounds": 20,
+ "mean_dauc_min": 0.0035928819444444684,
+ "mean_dauc_max": 0.03866440972222225,
+ "mean_dauc_median": 0.03113350694444446,
+ "mean_dauc_negative_k": 0,
+ "spearman_min": 0.8081387792496929,
+ "spearman_max": 0.9063047493364524,
+ "disagree_min": 2,
+ "disagree_max": 4,
+ "disagree_median": 3.0,
+ "with_1d_only_k": 7,
+ "with_2d_only_k": 20,
+ "with_exact_cell_disagreement_k": 7,
+ "only_2d_in_thin_cells_k": 13,
+ "with_5m_n60_only_1d_k": 7,
+ "with_25m_n60_only_1d_k": 4,
+ "dauc_5m_up_min": -0.00702916666666665,
+ "dauc_5m_up_max": 0.0013325000000000032,
+ "dauc_5m_up_negative_k": 8
+}

@@ -1,0 +1,3194 @@
+{
+ "t_ref_c": {
+  "value": 37.0,
+  "display": "37",
+  "units": "degC",
+  "source": "src/config.py",
+  "macro": "TRefC",
+  "note": ""
+ },
+ "t_ref_k": {
+  "value": 310.15,
+  "display": "310.15",
+  "units": "K",
+  "source": "src/config.py",
+  "macro": "TRefK",
+  "note": ""
+ },
+ "p_ref_mpa": {
+  "value": 10.0,
+  "display": "10",
+  "units": "MPa",
+  "source": "src/config.py",
+  "macro": "PRefMPa",
+  "note": ""
+ },
+ "salinity": {
+  "value": 0.032,
+  "display": "0.032",
+  "units": "weight fraction",
+  "source": "src/config.py",
+  "macro": "Salinity",
+  "note": ""
+ },
+ "rho_co2": {
+  "value": 683.4025737683004,
+  "display": "683.4",
+  "units": "kg/m3",
+  "source": "results/fluid_properties_reference.csv",
+  "macro": "RhoCoTwo",
+  "note": ""
+ },
+ "k_co2_gpa": {
+  "value": 0.06369125787145223,
+  "display": "0.0637",
+  "units": "GPa",
+  "source": "results/fluid_properties_reference.csv",
+  "macro": "KCoTwo",
+  "note": ""
+ },
+ "rho_brine": {
+  "value": 1018.79568282,
+  "display": "1018.8",
+  "units": "kg/m3",
+  "source": "results/fluid_properties_reference.csv",
+  "macro": "RhoBrine",
+  "note": ""
+ },
+ "k_brine_gpa": {
+  "value": 2.5176760927276565,
+  "display": "2.518",
+  "units": "GPa",
+  "source": "results/fluid_properties_reference.csv",
+  "macro": "KBrine",
+  "note": ""
+ },
+ "k_contrast": {
+  "value": 40,
+  "display": "40",
+  "units": "x",
+  "source": "results/fluid_properties_reference.csv",
+  "macro": "KContrast",
+  "note": "unrounded 39.5"
+ },
+ "pt_grid_pmin": {
+  "value": 5.0,
+  "display": "5",
+  "units": "MPa",
+  "source": "src/config.py",
+  "macro": "PtPMin",
+  "note": ""
+ },
+ "pt_grid_pmax": {
+  "value": 25.0,
+  "display": "25",
+  "units": "MPa",
+  "source": "src/config.py",
+  "macro": "PtPMax",
+  "note": ""
+ },
+ "pt_grid_tmin": {
+  "value": 30.0,
+  "display": "30",
+  "units": "degC",
+  "source": "src/config.py",
+  "macro": "PtTMin",
+  "note": ""
+ },
+ "pt_grid_tmax": {
+  "value": 80.0,
+  "display": "80",
+  "units": "degC",
+  "source": "src/config.py",
+  "macro": "PtTMax",
+  "note": ""
+ },
+ "pt_grid_np": {
+  "value": 41,
+  "display": "41",
+  "units": "-",
+  "source": "results/fluid_properties_pt_grid.csv",
+  "macro": "PtNP",
+  "note": ""
+ },
+ "pt_grid_nt": {
+  "value": 51,
+  "display": "51",
+  "units": "-",
+  "source": "results/fluid_properties_pt_grid.csv",
+  "macro": "PtNT",
+  "note": ""
+ },
+ "phi_utsira": {
+  "value": 0.37,
+  "display": "0.37",
+  "units": "-",
+  "source": "src/rockphysics.py",
+  "macro": "PhiUtsira",
+  "note": ""
+ },
+ "kdry_utsira": {
+  "value": 2.56,
+  "display": "2.56",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "KDryUtsira",
+  "note": ""
+ },
+ "g_utsira": {
+  "value": 0.84,
+  "display": "0.84",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "GShearUtsira",
+  "note": ""
+ },
+ "ks_utsira": {
+  "value": 39.29,
+  "display": "39.29",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "KMineralUtsira",
+  "note": ""
+ },
+ "rhos_utsira": {
+  "value": 2664.0,
+  "display": "2664",
+  "units": "kg/m3",
+  "source": "src/rockphysics.py",
+  "macro": "RhoGrainUtsira",
+  "note": ""
+ },
+ "phi_consolidated": {
+  "value": 0.2,
+  "display": "0.20",
+  "units": "-",
+  "source": "src/rockphysics.py",
+  "macro": "PhiConsolidated",
+  "note": ""
+ },
+ "kdry_consolidated": {
+  "value": 14.0,
+  "display": "14.00",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "KDryConsolidated",
+  "note": ""
+ },
+ "g_consolidated": {
+  "value": 12.0,
+  "display": "12.00",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "GShearConsolidated",
+  "note": ""
+ },
+ "ks_consolidated": {
+  "value": 36.6,
+  "display": "36.60",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "KMineralConsolidated",
+  "note": ""
+ },
+ "rhos_consolidated": {
+  "value": 2650.0,
+  "display": "2650",
+  "units": "kg/m3",
+  "source": "src/rockphysics.py",
+  "macro": "RhoGrainConsolidated",
+  "note": ""
+ },
+ "phi_soft": {
+  "value": 0.36,
+  "display": "0.36",
+  "units": "-",
+  "source": "src/rockphysics.py",
+  "macro": "PhiSoft",
+  "note": ""
+ },
+ "kdry_soft": {
+  "value": 1.37,
+  "display": "1.37",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "KDrySoft",
+  "note": ""
+ },
+ "g_soft": {
+  "value": 0.82,
+  "display": "0.82",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "GShearSoft",
+  "note": ""
+ },
+ "ks_soft": {
+  "value": 40.0,
+  "display": "40.00",
+  "units": "GPa",
+  "source": "src/rockphysics.py",
+  "macro": "KMineralSoft",
+  "note": ""
+ },
+ "rhos_soft": {
+  "value": 2600.0,
+  "display": "2600",
+  "units": "kg/m3",
+  "source": "src/rockphysics.py",
+  "macro": "RhoGrainSoft",
+  "note": ""
+ },
+ "vp_brine_sand": {
+  "value": 2103.82480001226,
+  "display": "2104",
+  "units": "m/s",
+  "source": "results/rockphysics_vs_saturation.csv",
+  "macro": "VpBrineSand",
+  "note": ""
+ },
+ "rho_brine_sand": {
+  "value": 2055.2744026434,
+  "display": "2055",
+  "units": "kg/m3",
+  "source": "results/rockphysics_vs_saturation.csv",
+  "macro": "RhoBrineSand",
+  "note": ""
+ },
+ "log_agreement_pct": {
+  "value": 2.7,
+  "display": "3",
+  "units": "%",
+  "source": "results/rockphysics_vs_saturation.csv vs williams2012 Table 1",
+  "macro": "LogAgreePct",
+  "note": "vp dev 2.63%, rho dev 0.26%; display is ceil bound"
+ },
+ "vp_co2_reuss": {
+  "value": 1405.928179171878,
+  "display": "1406",
+  "units": "m/s",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "VpCoTwoReuss",
+  "note": ""
+ },
+ "vp_co2_brie": {
+  "value": 1407.72341722783,
+  "display": "1408",
+  "units": "m/s",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "VpCoTwoBrie",
+  "note": ""
+ },
+ "vp_co2_hill": {
+  "value": 1503.0954814291629,
+  "display": "1503",
+  "units": "m/s",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "VpCoTwoHill",
+  "note": ""
+ },
+ "vp_co2_voigt": {
+  "value": 1592.748313582517,
+  "display": "1593",
+  "units": "m/s",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "VpCoTwoVoigt",
+  "note": ""
+ },
+ "vp_drop_pct": {
+  "value": 33.17275377856155,
+  "display": "33.2",
+  "units": "%",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "VpDropPct",
+  "note": ""
+ },
+ "r_top": {
+  "value": -0.2224993019895448,
+  "display": "-0.222",
+  "units": "-",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "RTop",
+  "note": ""
+ },
+ "pushdown_rate_col": {
+  "value": 0.4718982700538945,
+  "display": "0.472",
+  "units": "ms per m of CO2 column",
+  "source": "results/field_anchor_predictions.csv",
+  "macro": "PushRateCol",
+  "note": ""
+ },
+ "pushdown_rate_net": {
+  "value": 1.5942509123442383,
+  "display": "1.59",
+  "units": "ms per net m CO2",
+  "source": "results/field_anchor_predictions.csv (rate / (phi*S))",
+  "macro": "PushRateNet",
+  "note": ""
+ },
+ "ai_brine": {
+  "value": 4.323937259111568,
+  "display": "4.32",
+  "units": "1e6 kg m-2 s-1",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AiBrine",
+  "note": ""
+ },
+ "ai_co2": {
+  "value": 2.7499927661647123,
+  "display": "2.75",
+  "units": "1e6 kg m-2 s-1",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AiCoTwo",
+  "note": ""
+ },
+ "brie_cross_lo": {
+  "value": 0.8200000000000001,
+  "display": "0.82",
+  "units": "-",
+  "source": "results/rockphysics_vs_saturation.csv",
+  "macro": "BrieCrossLo",
+  "note": ""
+ },
+ "brie_cross_hi": {
+  "value": 0.8300000000000001,
+  "display": "0.83",
+  "units": "-",
+  "source": "results/rockphysics_vs_saturation.csv",
+  "macro": "BrieCrossHi",
+  "note": ""
+ },
+ "z_top": {
+  "value": 850.0,
+  "display": "850",
+  "units": "m",
+  "source": "src/earthmodels.py",
+  "macro": "ZTop",
+  "note": ""
+ },
+ "z_deep": {
+  "value": 1150.0,
+  "display": "1150",
+  "units": "m",
+  "source": "src/earthmodels.py",
+  "macro": "ZDeep",
+  "note": ""
+ },
+ "h_max": {
+  "value": 50.0,
+  "display": "50",
+  "units": "m",
+  "source": "src/earthmodels.py",
+  "macro": "HMax",
+  "note": ""
+ },
+ "plume_halfwidth": {
+  "value": 500.0,
+  "display": "500",
+  "units": "m",
+  "source": "src/earthmodels.py",
+  "macro": "PlumeHalfWidth",
+  "note": ""
+ },
+ "domain_w": {
+  "value": 4000.0,
+  "display": "4000",
+  "units": "m",
+  "source": "src/earthmodels.py",
+  "macro": "DomainW",
+  "note": ""
+ },
+ "domain_d": {
+  "value": 1500.0,
+  "display": "1500",
+  "units": "m",
+  "source": "src/earthmodels.py",
+  "macro": "DomainD",
+  "note": ""
+ },
+ "dt_ms": {
+  "value": 0.5,
+  "display": "0.5",
+  "units": "ms",
+  "source": "src/modeling1d.py",
+  "macro": "DtMs",
+  "note": ""
+ },
+ "n_samples": {
+  "value": 1600,
+  "display": "1600",
+  "units": "-",
+  "source": "src/modeling1d.py",
+  "macro": "NSamples",
+  "note": ""
+ },
+ "t_start": {
+  "value": 0.5,
+  "display": "0.5",
+  "units": "s",
+  "source": "src/modeling1d.py",
+  "macro": "TStart",
+  "note": ""
+ },
+ "seed": {
+  "value": 42,
+  "display": "42",
+  "units": "-",
+  "source": "src/config.py",
+  "macro": "GlobalSeed",
+  "note": ""
+ },
+ "background_rel": {
+  "value": 0.5,
+  "display": "0.5",
+  "units": "-",
+  "source": "src/detect.py",
+  "macro": "BackgroundRel",
+  "note": ""
+ },
+ "ref_cell_h": {
+  "value": 20.0,
+  "display": "20",
+  "units": "m",
+  "source": "src/detect.py (REFERENCE_CELL - mismatched-filter template cell)",
+  "macro": "RefCellH",
+  "note": ""
+ },
+ "ref_cell_s": {
+  "value": 0.8,
+  "display": "0.8",
+  "units": "-",
+  "source": "src/detect.py (REFERENCE_CELL - mismatched-filter template cell)",
+  "macro": "RefCellS",
+  "note": ""
+ },
+ "dx_2d": {
+  "value": 2.5,
+  "display": "2.5",
+  "units": "m",
+  "source": "results/sections2d_metadata.csv",
+  "macro": "DxTwoD",
+  "note": ""
+ },
+ "ppw_2d": {
+  "value": 11.22039893339872,
+  "display": "11.2",
+  "units": "points/wavelength",
+  "source": "results/sections2d_metadata.csv",
+  "macro": "PpwTwoD",
+  "note": "unrounded 11.220"
+ },
+ "dt_2d_ms": {
+  "value": 0.3382,
+  "display": "0.3382",
+  "units": "ms",
+  "source": "results/sections2d_metadata.csv",
+  "macro": "DtTwoDMs",
+  "note": ""
+ },
+ "cfl_2d": {
+  "value": 1.0,
+  "display": "1.000",
+  "units": "-",
+  "source": "results/sections2d_metadata.csv",
+  "macro": "CflTwoD",
+  "note": ""
+ },
+ "space_order_2d": {
+  "value": 8,
+  "display": "8",
+  "units": "-",
+  "source": "results/sections2d_metadata.csv",
+  "macro": "SpaceOrderTwoD",
+  "note": ""
+ },
+ "sigma_shift_ms": {
+  "value": 0.5,
+  "display": "0.5",
+  "units": "ms",
+  "source": "src/noise.py (NoiseParams default)",
+  "macro": "SigShiftMs",
+  "note": ""
+ },
+ "sigma_amp_pct": {
+  "value": 3.0,
+  "display": "3",
+  "units": "%",
+  "source": "src/noise.py (NoiseParams default)",
+  "macro": "SigAmpPct",
+  "note": ""
+ },
+ "sigma_df_pct": {
+  "value": 2.0,
+  "display": "2",
+  "units": "%",
+  "source": "src/noise.py (NoiseParams default)",
+  "macro": "SigDfPct",
+  "note": ""
+ },
+ "sigma_phase_deg": {
+  "value": 3.0,
+  "display": "3",
+  "units": "deg",
+  "source": "src/noise.py (NoiseParams default)",
+  "macro": "SigPhaseDeg",
+  "note": ""
+ },
+ "band_lo": {
+  "value": 6.0,
+  "display": "6",
+  "units": "Hz",
+  "source": "src/noise.py (NoiseParams default)",
+  "macro": "BandLo",
+  "note": ""
+ },
+ "band_hi": {
+  "value": 80.0,
+  "display": "80",
+  "units": "Hz",
+  "source": "src/noise.py (NoiseParams default)",
+  "macro": "BandHi",
+  "note": ""
+ },
+ "pred_lag_ms": {
+  "value": 25.0,
+  "display": "25",
+  "units": "ms",
+  "source": "src/noise.py (predictability_percent default)",
+  "macro": "PredLagMs",
+  "note": ""
+ },
+ "cal_worst": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "NRMS points",
+  "source": "results/noise_calibration_phase6.csv",
+  "macro": "CalWorst",
+  "note": "unrounded 0.93"
+ },
+ "prod_dev_max": {
+  "value": 4.939113153030064,
+  "display": "4.9",
+  "units": "NRMS points",
+  "source": "results/achieved_nrms_production.csv",
+  "macro": "ProdDevMax",
+  "note": ""
+ },
+ "prod_dev_max_at": {
+  "value": 64.93911315303006,
+  "display": "64.9",
+  "units": "%",
+  "source": "results/achieved_nrms_production.csv",
+  "macro": "ProdDevMaxAt",
+  "note": "nominal 60 at 30 Hz"
+ },
+ "prod_dev_min": {
+  "value": -1.8532812598129027,
+  "display": "-1.9",
+  "units": "NRMS points",
+  "source": "results/achieved_nrms_production.csv",
+  "macro": "ProdDevMin",
+  "note": ""
+ },
+ "prod_p10_at60": {
+  "value": 39.01177337615459,
+  "display": "39",
+  "units": "%",
+  "source": "results/achieved_nrms_production.csv",
+  "macro": "ProdPTenAtSixty",
+  "note": ""
+ },
+ "prod_p90_at60": {
+  "value": 119.93073025103962,
+  "display": "120",
+  "units": "%",
+  "source": "results/achieved_nrms_production.csv",
+  "macro": "ProdPNinetyAtSixty",
+  "note": ""
+ },
+ "n_signal": {
+  "value": 150,
+  "display": "150",
+  "units": "realizations",
+  "source": "src/detect.py",
+  "macro": "NSignal",
+  "note": ""
+ },
+ "n_test": {
+  "value": 40,
+  "display": "40",
+  "units": "realizations",
+  "source": "src/detect.py",
+  "macro": "NTest",
+  "note": ""
+ },
+ "n_train": {
+  "value": 90,
+  "display": "90",
+  "units": "realizations",
+  "source": "src/detect.py",
+  "macro": "NTrain",
+  "note": ""
+ },
+ "n_val": {
+  "value": 20,
+  "display": "20",
+  "units": "realizations",
+  "source": "src/detect.py",
+  "macro": "NVal",
+  "note": ""
+ },
+ "n_null": {
+  "value": 1200,
+  "display": "1200",
+  "units": "realizations",
+  "source": "src/detect.py",
+  "macro": "NNull",
+  "note": ""
+ },
+ "n_thick": {
+  "value": 16,
+  "display": "16",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "NThick",
+  "note": ""
+ },
+ "n_sat": {
+  "value": 6,
+  "display": "6",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "NSat",
+  "note": ""
+ },
+ "n_freq": {
+  "value": 3,
+  "display": "3",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "NFreq",
+  "note": ""
+ },
+ "n_nrms": {
+  "value": 6,
+  "display": "6",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "NNrms",
+  "note": ""
+ },
+ "n_cells": {
+  "value": 1728,
+  "display": "1728",
+  "units": "cells per detector",
+  "source": "results/detection_grid.csv",
+  "macro": "NCells",
+  "note": ""
+ },
+ "h_min_grid": {
+  "value": 1.0,
+  "display": "1",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HMinGrid",
+  "note": ""
+ },
+ "s_min_grid": {
+  "value": 0.1,
+  "display": "0.1",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "SMinGrid",
+  "note": ""
+ },
+ "s_max_grid": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "SMaxGrid",
+  "note": ""
+ },
+ "h_fine_step": {
+  "value": 1.0,
+  "display": "1",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HFineStep",
+  "note": ""
+ },
+ "h_fine_end": {
+  "value": 8.0,
+  "display": "8",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HFineEnd",
+  "note": ""
+ },
+ "h_level_coarse_1": {
+  "value": 10.0,
+  "display": "10",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseA",
+  "note": ""
+ },
+ "h_level_coarse_2": {
+  "value": 12.0,
+  "display": "12",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseB",
+  "note": ""
+ },
+ "h_level_coarse_3": {
+  "value": 15.0,
+  "display": "15",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseC",
+  "note": ""
+ },
+ "h_level_coarse_4": {
+  "value": 20.0,
+  "display": "20",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseD",
+  "note": ""
+ },
+ "h_level_coarse_5": {
+  "value": 25.0,
+  "display": "25",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseE",
+  "note": ""
+ },
+ "h_level_coarse_6": {
+  "value": 30.0,
+  "display": "30",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseF",
+  "note": ""
+ },
+ "h_level_coarse_7": {
+  "value": 40.0,
+  "display": "40",
+  "units": "m",
+  "source": "results/detection_grid.csv",
+  "macro": "HLevelCoarseG",
+  "note": ""
+ },
+ "s_level_inner_1": {
+  "value": 0.2,
+  "display": "0.2",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "SLevelInnerA",
+  "note": ""
+ },
+ "s_level_inner_2": {
+  "value": 0.4,
+  "display": "0.4",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "SLevelInnerB",
+  "note": ""
+ },
+ "s_level_inner_3": {
+  "value": 0.6,
+  "display": "0.6",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "SLevelInnerC",
+  "note": ""
+ },
+ "s_level_inner_4": {
+  "value": 0.8,
+  "display": "0.8",
+  "units": "-",
+  "source": "results/detection_grid.csv",
+  "macro": "SLevelInnerD",
+  "note": ""
+ },
+ "n_boot": {
+  "value": 200,
+  "display": "200",
+  "units": "resamples",
+  "source": "results/min_detectable.csv",
+  "macro": "NBoot",
+  "note": ""
+ },
+ "cnn_params": {
+  "value": 23361,
+  "display": "23361",
+  "units": "parameters",
+  "source": "src/cnn.py (SmallCNN parameter count)",
+  "macro": "CnnParams",
+  "note": ""
+ },
+ "cnn_epochs": {
+  "value": 30,
+  "display": "30",
+  "units": "epochs",
+  "source": "src/cnn.py",
+  "macro": "CnnEpochs",
+  "note": ""
+ },
+ "cnn_seeds": {
+  "value": 3,
+  "display": "3",
+  "units": "training seeds",
+  "source": "src/cnn.py",
+  "macro": "CnnSeeds",
+  "note": ""
+ },
+ "tuning_meas_15": {
+  "value": 18.235557636880884,
+  "display": "18.24",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunMeasFifteen",
+  "note": ""
+ },
+ "tuning_pred_15": {
+  "value": 18.26996173441,
+  "display": "18.27",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunPredFifteen",
+  "note": ""
+ },
+ "tuning_l4_15": {
+  "value": 23.4321363195313,
+  "display": "23.43",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunLFourFifteen",
+  "note": ""
+ },
+ "tuning_meas_30": {
+  "value": 9.10013277239432,
+  "display": "9.10",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunMeasThirty",
+  "note": ""
+ },
+ "tuning_pred_30": {
+  "value": 9.134980867205,
+  "display": "9.13",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunPredThirty",
+  "note": ""
+ },
+ "tuning_l4_30": {
+  "value": 11.71606815976565,
+  "display": "11.72",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunLFourThirty",
+  "note": ""
+ },
+ "tuning_meas_45": {
+  "value": 6.057654028097991,
+  "display": "6.06",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunMeasFortyFive",
+  "note": ""
+ },
+ "tuning_pred_45": {
+  "value": 6.089987244803332,
+  "display": "6.09",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunPredFortyFive",
+  "note": ""
+ },
+ "tuning_l4_45": {
+  "value": 7.810712106510433,
+  "display": "7.81",
+  "units": "m",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunLFourFortyFive",
+  "note": ""
+ },
+ "tuning_dev_bound": {
+  "value": 0.6,
+  "display": "0.6",
+  "units": "%",
+  "source": "results/wedge_tuning_summary.csv",
+  "macro": "TunDevBound",
+  "note": "worst unrounded 0.53%"
+ },
+ "lambda4_factor": {
+  "value": 1.282549830161864,
+  "display": "1.283",
+  "units": "-",
+  "source": "analytic: pi/sqrt(6) (Ricker peak-to-trough vs lambda/4)",
+  "macro": "LFourFactor",
+  "note": ""
+ },
+ "pushdown_max": {
+  "value": 23.5976343019471,
+  "display": "23.6",
+  "units": "ms",
+  "source": "results/wedge_attributes_4d.csv (pushdown_measured_s x 1e3)",
+  "macro": "PushMax",
+  "note": ""
+ },
+ "pushdown_max_h": {
+  "value": 50.0,
+  "display": "50",
+  "units": "m",
+  "source": "results/wedge_attributes_4d.csv",
+  "macro": "PushMaxH",
+  "note": ""
+ },
+ "pushdown_max_s": {
+  "value": 0.75,
+  "display": "0.75",
+  "units": "-",
+  "source": "results/wedge_attributes_4d.csv",
+  "macro": "PushMaxS",
+  "note": ""
+ },
+ "h_energy_10": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HEnergyTen",
+  "note": ""
+ },
+ "h_energy_20": {
+  "value": 1.7647058823529411,
+  "display": "1.8",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HEnergyTwenty",
+  "note": ""
+ },
+ "h_energy_30": {
+  "value": 1.958333333333333,
+  "display": "2.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HEnergyThirty",
+  "note": ""
+ },
+ "h_energy_40": {
+  "value": 2.666666666666667,
+  "display": "2.7",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HEnergyForty",
+  "note": ""
+ },
+ "h_energy_50": {
+  "value": 3.0,
+  "display": "3.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HEnergyFifty",
+  "note": ""
+ },
+ "h_energy_60": {
+  "value": 4.5,
+  "display": "4.5",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HEnergySixty",
+  "note": ""
+ },
+ "h_matched_10": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMatchedTen",
+  "note": ""
+ },
+ "h_matched_20": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMatchedTwenty",
+  "note": ""
+ },
+ "h_matched_30": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMatchedThirty",
+  "note": ""
+ },
+ "h_matched_40": {
+  "value": 1.625,
+  "display": "1.6",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMatchedForty",
+  "note": ""
+ },
+ "h_matched_50": {
+  "value": 1.8333333333333337,
+  "display": "1.8",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMatchedFifty",
+  "note": ""
+ },
+ "h_matched_60": {
+  "value": 6.0,
+  "display": "6.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMatchedSixty",
+  "note": ""
+ },
+ "h_cnn_10": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HCnnTen",
+  "note": ""
+ },
+ "h_cnn_20": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HCnnTwenty",
+  "note": ""
+ },
+ "h_cnn_30": {
+  "value": 1.1777777777777778,
+  "display": "1.2",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HCnnThirty",
+  "note": ""
+ },
+ "h_cnn_40": {
+  "value": 1.898148148148148,
+  "display": "1.9",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HCnnForty",
+  "note": ""
+ },
+ "h_cnn_50": {
+  "value": 2.0363636363636366,
+  "display": "2.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HCnnFifty",
+  "note": ""
+ },
+ "h_cnn_60": {
+  "value": 3.0833333333333335,
+  "display": "3.1",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HCnnSixty",
+  "note": ""
+ },
+ "h_mismatched_10": {
+  "value": 2.8181818181818183,
+  "display": "2.8",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMismatchedTen",
+  "note": ""
+ },
+ "h_mismatched_20": {
+  "value": 4.0,
+  "display": "4.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMismatchedTwenty",
+  "note": ""
+ },
+ "h_mismatched_30": {
+  "value": 5.500000000000001,
+  "display": "5.5",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMismatchedThirty",
+  "note": ""
+ },
+ "h_mismatched_40": {
+  "value": 8.0,
+  "display": "8.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMismatchedForty",
+  "note": ""
+ },
+ "h_mismatched_50": {
+  "value": 14.25,
+  "display": "14.3",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMismatchedFifty",
+  "note": ""
+ },
+ "h_mismatched_60": {
+  "value": 15.0,
+  "display": "15.0",
+  "units": "m",
+  "source": "results/min_detectable.csv (30 Hz, S=0.8, P_FA=0.05)",
+  "macro": "HMismatchedSixty",
+  "note": ""
+ },
+ "mass_energy_10": {
+  "value": 25.285895229427112,
+  "display": "25",
+  "units": "kg/m2",
+  "source": "results/min_detectable.csv",
+  "macro": "MassEnergyTen",
+  "note": ""
+ },
+ "mass_energy_60": {
+  "value": 252.8589522942712,
+  "display": "253",
+  "units": "kg/m2",
+  "source": "results/min_detectable.csv",
+  "macro": "MassEnergySixty",
+  "note": ""
+ },
+ "mass_cnn_60": {
+  "value": 126.4294761471356,
+  "display": "126",
+  "units": "kg/m2",
+  "source": "results/min_detectable.csv",
+  "macro": "MassCnnSixty",
+  "note": ""
+ },
+ "mass_matched_60": {
+  "value": 101.14358091770843,
+  "display": "101",
+  "units": "kg/m2",
+  "source": "results/min_detectable.csv",
+  "macro": "MassMatchedSixty",
+  "note": ""
+ },
+ "h_energy_60_f15": {
+  "value": 10.0,
+  "display": "10.0",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HEnergySixtyFFifteen",
+  "note": ""
+ },
+ "h_energy_60_f30": {
+  "value": 4.5,
+  "display": "4.5",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HEnergySixtyFThirty",
+  "note": ""
+ },
+ "h_energy_60_f45": {
+  "value": 2.6923076923076925,
+  "display": "2.7",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HEnergySixtyFFortyFive",
+  "note": ""
+ },
+ "pfa01_delta_max": {
+  "value": 1.9,
+  "display": "1.9",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "PfaOneDeltaMax",
+  "note": "unrounded 1.83"
+ },
+ "h_energy_60_pfa01": {
+  "value": 6.333333333333334,
+  "display": "6.3",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HEnergySixtyPfaOne",
+  "note": ""
+ },
+ "band_typ_lo": {
+  "value": 0.12834224598930466,
+  "display": "0.1",
+  "units": "m",
+  "source": "results/min_detectable.csv (p10/p90 half-widths, non-censored)",
+  "macro": "BandTypLo",
+  "note": ""
+ },
+ "band_typ_hi": {
+  "value": 0.574594155844156,
+  "display": "0.6",
+  "units": "m",
+  "source": "results/min_detectable.csv (p10/p90 half-widths, non-censored, 75th pct)",
+  "macro": "BandTypHi",
+  "note": ""
+ },
+ "band_matched60_lo": {
+  "value": 3.01,
+  "display": "3.0",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "BandMatchedSixtyLo",
+  "note": ""
+ },
+ "band_matched60_hi": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "BandMatchedSixtyHi",
+  "note": ""
+ },
+ "band_mism50_lo": {
+  "value": 5.649999999999997,
+  "display": "5.6",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "BandMismFiftyLo",
+  "note": ""
+ },
+ "cnn_seedstd_max30": {
+  "value": 0.1369869778437551,
+  "display": "0.14",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "CnnSeedStdMaxThirty",
+  "note": ""
+ },
+ "cnn_seedstd_max": {
+  "value": 0.1662958838566196,
+  "display": "0.17",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "CnnSeedStdMax",
+  "note": ""
+ },
+ "cnn_seedstd_max01": {
+  "value": 1.296362432175337,
+  "display": "1.30",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "CnnSeedStdMaxPfaOne",
+  "note": "at 15 Hz, NRMS 60%"
+ },
+ "exceed_energy": {
+  "value": 226,
+  "display": "226",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "ExceedEnergy",
+  "note": ""
+ },
+ "exceed_cnn": {
+  "value": 281,
+  "display": "281",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv + detection_cnn.csv",
+  "macro": "ExceedCnn",
+  "note": ""
+ },
+ "exceed_energy_pos": {
+  "value": 372,
+  "display": "372",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "ExceedEnergyPos",
+  "note": ""
+ },
+ "exceed_energy_pos_hi": {
+  "value": 366,
+  "display": "366",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "ExceedEnergyPosHi",
+  "note": ""
+ },
+ "bracket_exceptions": {
+  "value": 4,
+  "display": "4",
+  "units": "cells",
+  "source": "recomputed: detection_grid + detection_cnn (NRMS <= 30%)",
+  "macro": "BracketExceptions",
+  "note": ""
+ },
+ "bracket_cells_lo": {
+  "value": 864,
+  "display": "864",
+  "units": "cells",
+  "source": "recomputed",
+  "macro": "BracketCellsLo",
+  "note": ""
+ },
+ "ex_cell_matched": {
+  "value": 0.7814375,
+  "display": "0.78",
+  "units": "AUC",
+  "source": "recomputed",
+  "macro": "ExCellMatched",
+  "note": ""
+ },
+ "ex_cell_energy": {
+  "value": 0.9780416666666668,
+  "display": "0.98",
+  "units": "AUC",
+  "source": "recomputed",
+  "macro": "ExCellEnergy",
+  "note": ""
+ },
+ "ex_cell_cnn": {
+  "value": 0.9997916666666664,
+  "display": "1.00",
+  "units": "AUC",
+  "source": "recomputed",
+  "macro": "ExCellCnn",
+  "note": ""
+ },
+ "mm_over_matched_lo": {
+  "value": 2,
+  "display": "2",
+  "units": "x",
+  "source": "results/min_detectable.csv",
+  "macro": "MmOverMatchedLo",
+  "note": "unrounded 2.50"
+ },
+ "mm_over_matched_hi": {
+  "value": 8,
+  "display": "8",
+  "units": "x",
+  "source": "results/min_detectable.csv",
+  "macro": "MmOverMatchedHi",
+  "note": "unrounded 7.77"
+ },
+ "mm_over_energy_lo": {
+  "value": 2,
+  "display": "2",
+  "units": "x",
+  "source": "results/min_detectable.csv",
+  "macro": "MmOverEnergyLo",
+  "note": "unrounded 2.27"
+ },
+ "mm_over_energy_hi": {
+  "value": 5,
+  "display": "5",
+  "units": "x",
+  "source": "results/min_detectable.csv",
+  "macro": "MmOverEnergyHi",
+  "note": "unrounded 4.75"
+ },
+ "mm_gt_matched": {
+  "value": 12,
+  "display": "12",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv (30 Hz)",
+  "macro": "MmGtMatched",
+  "note": ""
+ },
+ "cells_30hz": {
+  "value": 576,
+  "display": "576",
+  "units": "cells",
+  "source": "recomputed",
+  "macro": "CellsThirtyHz",
+  "note": ""
+ },
+ "tr_cells": {
+  "value": 24,
+  "display": "24",
+  "units": "cells",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrCells",
+  "note": ""
+ },
+ "tr_mean_dauc": {
+  "value": 0.027181423611111127,
+  "display": "+0.027",
+  "units": "AUC",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrMeanDauc",
+  "note": ""
+ },
+ "tr_spearman": {
+  "value": 0.9009367681498829,
+  "display": "0.901",
+  "units": "-",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrSpearman",
+  "note": ""
+ },
+ "tr_worst_1d": {
+  "value": 0.5939791666666666,
+  "display": "0.59",
+  "units": "AUC",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrWorstOneD",
+  "note": ""
+ },
+ "tr_worst_2d": {
+  "value": 0.877275,
+  "display": "0.88",
+  "units": "AUC",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrWorstTwoD",
+  "note": ""
+ },
+ "tr_n_sig_2d": {
+  "value": 100,
+  "display": "100",
+  "units": "realizations",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrNSigTwoD",
+  "note": ""
+ },
+ "pool_traces": {
+  "value": 120,
+  "display": "120",
+  "units": "traces",
+  "source": "src/run_transfer_detection.py (docstring)",
+  "macro": "PoolTraces",
+  "note": ""
+ },
+ "pool_gain": {
+  "value": 10.954451150103322,
+  "display": "11",
+  "units": "x",
+  "source": "sqrt(pool_traces), incoherent-stationary-noise idealization",
+  "macro": "PoolGain",
+  "note": "unrounded 10.95"
+ },
+ "sens_baseline_30": {
+  "value": 1.958333333333333,
+  "display": "1.96",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "SensBaseThirty",
+  "note": ""
+ },
+ "sens_baseline_60": {
+  "value": 4.5,
+  "display": "4.5",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "SensBaseSixty",
+  "note": ""
+ },
+ "d_voigt_30": {
+  "value": 0.916666666666667,
+  "display": "+0.92",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DVoigtThirty",
+  "note": ""
+ },
+ "d_voigt_60": {
+  "value": 4.833333333333334,
+  "display": "+4.8",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DVoigtSixty",
+  "note": ""
+ },
+ "d_hill_30": {
+  "value": 0.5972222222222223,
+  "display": "+0.60",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DHillThirty",
+  "note": ""
+ },
+ "d_brie_30": {
+  "value": 0.0,
+  "display": "+0.00",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DBrieThirty",
+  "note": ""
+ },
+ "d_soft_30": {
+  "value": -0.208333333333333,
+  "display": "-0.21",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DSoftThirty",
+  "note": ""
+ },
+ "d_soft_60": {
+  "value": -1.75,
+  "display": "-1.75",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DSoftSixty",
+  "note": ""
+ },
+ "d_matched_30": {
+  "value": -0.958333333333333,
+  "display": "-0.96",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DMatchedThirty",
+  "note": ""
+ },
+ "d_generic_30": {
+  "value": 3.541666666666668,
+  "display": "+3.54",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DGenericThirty",
+  "note": ""
+ },
+ "d_generic_60": {
+  "value": 10.5,
+  "display": "+10.5",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DGenericSixty",
+  "note": ""
+ },
+ "d_bg2_30": {
+  "value": 2.041666666666667,
+  "display": "+2.04",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DBgTwoThirty",
+  "note": ""
+ },
+ "d_bg05_30": {
+  "value": -0.958333333333333,
+  "display": "-0.96",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DBgHalfThirty",
+  "note": ""
+ },
+ "cons_censored": {
+  "value": true,
+  "display": "True",
+  "units": "-",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "ConsCensored",
+  "note": "consolidated frame censored beyond 50 m grid at NRMS 30 and 60"
+ },
+ "cons_auc_h2_30": {
+  "value": 0.4079375,
+  "display": "0.41",
+  "units": "AUC",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "ConsAucHTwoThirty",
+  "note": ""
+ },
+ "cons_auc_h2_60": {
+  "value": 0.5022916666666667,
+  "display": "0.50",
+  "units": "AUC",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "ConsAucHTwoSixty",
+  "note": ""
+ },
+ "d_phase_max30": {
+  "value": 0.1121794871794867,
+  "display": "0.11",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DPhaseMaxThirty",
+  "note": ""
+ },
+ "d_spec_max30": {
+  "value": 0.1011904761904758,
+  "display": "0.10",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DSpecMaxThirty",
+  "note": ""
+ },
+ "d_subgrid_max60": {
+  "value": 0.6538461538461537,
+  "display": "0.65",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DSubgridMaxSixty",
+  "note": ""
+ },
+ "fact_pen_utsira": {
+  "value": 0.916666666666667,
+  "display": "0.92",
+  "units": "m",
+  "source": "results/sensitivity_factorial.csv",
+  "macro": "FactPenUtsira",
+  "note": ""
+ },
+ "fact_pen_soft": {
+  "value": 0.25,
+  "display": "0.25",
+  "units": "m",
+  "source": "results/sensitivity_factorial.csv",
+  "macro": "FactPenSoft",
+  "note": ""
+ },
+ "sens_n_variants": {
+  "value": 13,
+  "display": "13",
+  "units": "variants (excl. baseline)",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "SensNVariants",
+  "note": ""
+ },
+ "anchor_n": {
+  "value": 11,
+  "display": "11",
+  "units": "observables",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorN",
+  "note": ""
+ },
+ "anchor_factor_max": {
+  "value": 1.4085398003195395,
+  "display": "1.41",
+  "units": "x",
+  "source": "results/field_anchor_comparison.csv (recomputed max pred/published factor)",
+  "macro": "AnchorFactorMax",
+  "note": ""
+ },
+ "anchor_vp_pred": {
+  "value": 1405.928179171878,
+  "display": "1406",
+  "units": "m/s",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorVpPred",
+  "note": ""
+ },
+ "anchor_vp_pub_lo": {
+  "value": 1464.0,
+  "display": "1464",
+  "units": "m/s",
+  "source": "results/field_anchor_comparison.csv (williams2012)",
+  "macro": "AnchorVpPubLo",
+  "note": ""
+ },
+ "anchor_vp_pub_hi": {
+  "value": 1474.0,
+  "display": "1474",
+  "units": "m/s",
+  "source": "results/field_anchor_comparison.csv (williams2012)",
+  "macro": "AnchorVpPubHi",
+  "note": ""
+ },
+ "anchor_vp_red_pub": {
+  "value": 30.0,
+  "display": "30",
+  "units": "%",
+  "source": "results/field_anchor_comparison.csv (arts2008)",
+  "macro": "AnchorVpRedPub",
+  "note": ""
+ },
+ "anchor_ratio_pred": {
+  "value": 0.6359927541431878,
+  "display": "0.636",
+  "units": "-",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorRatioPred",
+  "note": ""
+ },
+ "anchor_ratio_pub": {
+  "value": 0.625,
+  "display": "0.625",
+  "units": "-",
+  "source": "results/field_anchor_comparison.csv (chadwick2010tle, derived)",
+  "macro": "AnchorRatioPub",
+  "note": ""
+ },
+ "anchor_rtop_pub": {
+  "value": 0.1914893617021276,
+  "display": "0.191",
+  "units": "-",
+  "source": "results/field_anchor_comparison.csv (derived from williams2012)",
+  "macro": "AnchorRTopPub",
+  "note": ""
+ },
+ "anchor_tuning_pred": {
+  "value": 9.0,
+  "display": "9.0",
+  "units": "m",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorTuningPred",
+  "note": ""
+ },
+ "anchor_tuning_pub_lo": {
+  "value": 7.5,
+  "display": "7.5",
+  "units": "m",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorTuningPubLo",
+  "note": ""
+ },
+ "anchor_tuning_pub_hi": {
+  "value": 8.0,
+  "display": "8.0",
+  "units": "m",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorTuningPubHi",
+  "note": ""
+ },
+ "anchor_pd60_pred": {
+  "value": 28.31389620323367,
+  "display": "28.3",
+  "units": "ms",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorPdSixtyPred",
+  "note": ""
+ },
+ "anchor_pd60_pub": {
+  "value": 22.0,
+  "display": "22",
+  "units": "ms",
+  "source": "results/field_anchor_comparison.csv (chadwick2004)",
+  "macro": "AnchorPdSixtyPub",
+  "note": ""
+ },
+ "anchor_pd90_pred": {
+  "value": 42.25619400958619,
+  "display": "42.3",
+  "units": "ms",
+  "source": "results/field_anchor_comparison.csv",
+  "macro": "AnchorPdNinetyPred",
+  "note": ""
+ },
+ "anchor_pd90_pub": {
+  "value": 30.0,
+  "display": "30",
+  "units": "ms",
+  "source": "results/field_anchor_comparison.csv (chadwick2004/arts2008)",
+  "macro": "AnchorPdNinetyPub",
+  "note": ""
+ },
+ "sleipner_nrms_lo": {
+  "value": 45.0,
+  "display": "45",
+  "units": "%",
+  "source": "results/sleipner_literature.csv (jun2022)",
+  "macro": "SleipnerNrmsLo",
+  "note": ""
+ },
+ "sleipner_nrms_hi": {
+  "value": 53.0,
+  "display": "53",
+  "units": "%",
+  "source": "results/sleipner_literature.csv (jun2022)",
+  "macro": "SleipnerNrmsHi",
+  "note": ""
+ },
+ "sleipner_h_easy": {
+  "value": 2.0,
+  "display": "2",
+  "units": "m",
+  "source": "results/sleipner_literature.csv (chadwick2014)",
+  "macro": "SleipnerHEasy",
+  "note": ""
+ },
+ "sleipner_h_hard": {
+  "value": 0.5,
+  "display": "0.5",
+  "units": "m",
+  "source": "results/sleipner_literature.csv (chadwick2014)",
+  "macro": "SleipnerHHard",
+  "note": ""
+ },
+ "sleipner_mass_lo": {
+  "value": 500.0,
+  "display": "500",
+  "units": "t",
+  "source": "results/sleipner_literature.csv (chadwick2006)",
+  "macro": "SleipnerMassLo",
+  "note": ""
+ },
+ "sleipner_mass_hi": {
+  "value": 2100.0,
+  "display": "2100",
+  "units": "t",
+  "source": "results/sleipner_literature.csv (chadwick2014)",
+  "macro": "SleipnerMassHi",
+  "note": ""
+ },
+ "sleipner_xeq_before": {
+  "value": 65.08,
+  "display": "65",
+  "units": "%",
+  "source": "results/sleipner_literature_verification.json (singh2025: NRMS 0.6508)",
+  "macro": "SleipnerXeqBefore",
+  "note": ""
+ },
+ "sleipner_xeq_after": {
+  "value": 55.81,
+  "display": "56",
+  "units": "%",
+  "source": "results/sleipner_literature_verification.json (singh2025: NRMS 0.5581)",
+  "macro": "SleipnerXeqAfter",
+  "note": ""
+ },
+ "anchor_tuning_argmax": {
+  "value": 9.0,
+  "display": "9.0",
+  "units": "m",
+  "source": "results/field_anchor_thickness_sweep.csv",
+  "macro": "AnchorTuningArgmax",
+  "note": ""
+ },
+ "fulltest_max_shift": {
+  "value": 0.52,
+  "display": "0.52",
+  "units": "m",
+  "source": "results/classical_fulltest_summary.csv",
+  "macro": "FulltestMaxShift",
+  "note": ""
+ },
+ "pfa_headline": {
+  "value": 0.05,
+  "display": "0.05",
+  "units": "-",
+  "source": "results/min_detectable.csv (p_fa levels)",
+  "macro": "PfaHeadline",
+  "note": ""
+ },
+ "pfa_strict": {
+  "value": 0.01,
+  "display": "0.01",
+  "units": "-",
+  "source": "results/min_detectable.csv (p_fa levels)",
+  "macro": "PfaStrict",
+  "note": ""
+ },
+ "pd_target": {
+  "value": 0.9,
+  "display": "0.9",
+  "units": "-",
+  "source": "src/run_phase6_analysis.py (P_D >= 0.9 criterion)",
+  "macro": "PdTarget",
+  "note": ""
+ },
+ "val_arrival_pct": {
+  "value": 1,
+  "display": "1",
+  "units": "%",
+  "source": "tests/test_modeling2d.py (direct-arrival tolerance 0.01)",
+  "macro": "ValArrivalPct",
+  "note": ""
+ },
+ "val_reflector_pct": {
+  "value": 1,
+  "display": "1",
+  "units": "%",
+  "source": "tests/test_modeling2d.py (flat-reflector tolerance 0.01)",
+  "macro": "ValReflectorPct",
+  "note": ""
+ },
+ "val_boundary_pct": {
+  "value": 2,
+  "display": "2",
+  "units": "%",
+  "source": "tests/test_modeling2d.py (boundary residual bound 0.02 of direct peak)",
+  "macro": "ValBoundaryPct",
+  "note": ""
+ },
+ "null_expected_fa": {
+  "value": 12.0,
+  "display": "12",
+  "units": "expected false alarms",
+  "source": "N_NULL x P_FA (src/detect.py, min_detectable p_fa)",
+  "macro": "NullExpectedFa",
+  "note": ""
+ },
+ "brie_exponent": {
+  "value": 3.0,
+  "display": "3",
+  "units": "-",
+  "source": "src/rockphysics.py (BRIE_EXPONENT_DEFAULT)",
+  "macro": "BrieExponent",
+  "note": ""
+ },
+ "noise_rel_rms_pct": {
+  "value": 3.0,
+  "display": "3",
+  "units": "%",
+  "source": "src/noise.py (NoiseParams default noise_rel_rms)",
+  "macro": "NoiseRelRmsPct",
+  "note": ""
+ },
+ "master_scale_min": {
+  "value": 0.75,
+  "display": "0.75",
+  "units": "-",
+  "source": "results/noise_calibration_phase6.csv (min master_scale)",
+  "macro": "MasterScaleMin",
+  "note": "at 45 Hz, NRMS 10%"
+ },
+ "master_scale_max": {
+  "value": 7.125,
+  "display": "7.125",
+  "units": "-",
+  "source": "results/noise_calibration_phase6.csv (max master_scale)",
+  "macro": "MasterScaleMax",
+  "note": "at 15 Hz, NRMS 60%"
+ },
+ "win_pad_periods": {
+  "value": 1.2,
+  "display": "1.2",
+  "units": "dominant periods",
+  "source": "src/detect.py (detection_window: breadth = k / f_dom)",
+  "macro": "WinPadPeriods",
+  "note": ""
+ },
+ "win_base_allow_ms": {
+  "value": 75.0,
+  "display": "75",
+  "units": "ms",
+  "source": "src/detect.py (detection_window: base allowance after t_top)",
+  "macro": "WinBaseAllowMs",
+  "note": ""
+ },
+ "nrms_half_win_ms": {
+  "value": 100.0,
+  "display": "100",
+  "units": "ms",
+  "source": "src/detect.py (build_signal_library: NRMS window = deep event +/- half)",
+  "macro": "NrmsHalfWinMs",
+  "note": ""
+ },
+ "cnn_batch": {
+  "value": 256,
+  "display": "256",
+  "units": "examples",
+  "source": "src/cnn.py (BATCH)",
+  "macro": "CnnBatch",
+  "note": ""
+ },
+ "cnn_lr": {
+  "value": 0.001,
+  "display": "0.001",
+  "units": "-",
+  "source": "src/cnn.py (LR, Adam)",
+  "macro": "CnnLr",
+  "note": ""
+ },
+ "cnn_patience": {
+  "value": 5,
+  "display": "5",
+  "units": "epochs",
+  "source": "src/cnn.py (PATIENCE, early stopping on validation AUC)",
+  "macro": "CnnPatience",
+  "note": ""
+ },
+ "cnn_kernel": {
+  "value": 9,
+  "display": "9",
+  "units": "samples",
+  "source": "src/cnn.py (SmallCNN Conv1d kernel_size)",
+  "macro": "CnnKernel",
+  "note": ""
+ },
+ "cnn_channels_one": {
+  "value": 16,
+  "display": "16",
+  "units": "channels",
+  "source": "src/cnn.py (SmallCNN Conv1d out_channels)",
+  "macro": "CnnChannelsOne",
+  "note": ""
+ },
+ "cnn_channels_two": {
+  "value": 32,
+  "display": "32",
+  "units": "channels",
+  "source": "src/cnn.py (SmallCNN Conv1d out_channels)",
+  "macro": "CnnChannelsTwo",
+  "note": ""
+ },
+ "cnn_channels_three": {
+  "value": 64,
+  "display": "64",
+  "units": "channels",
+  "source": "src/cnn.py (SmallCNN Conv1d out_channels)",
+  "macro": "CnnChannelsThree",
+  "note": ""
+ },
+ "cnn_pool": {
+  "value": 2,
+  "display": "2",
+  "units": "samples",
+  "source": "src/cnn.py (SmallCNN MaxPool1d kernel_size)",
+  "macro": "CnnPool",
+  "note": ""
+ },
+ "ppw_2d_monitor": {
+  "value": 7.498283622250016,
+  "display": "7.5",
+  "units": "points/wavelength",
+  "source": "results/sections2d_metadata.csv (monitor run)",
+  "macro": "PpwTwoDMonitor",
+  "note": "unrounded 7.498; h=15 m, S=0.8"
+ },
+ "sec2d_thickness": {
+  "value": 15.0,
+  "display": "15",
+  "units": "m",
+  "source": "results/sections2d_metadata.csv (monitor run)",
+  "macro": "SecTwoDThick",
+  "note": ""
+ },
+ "sec2d_s_co2": {
+  "value": 0.8,
+  "display": "0.8",
+  "units": "-",
+  "source": "results/sections2d_metadata.csv (monitor run)",
+  "macro": "SecTwoDSat",
+  "note": ""
+ },
+ "sec2d_f_dom": {
+  "value": 30.0,
+  "display": "30",
+  "units": "Hz",
+  "source": "results/sections2d_metadata.csv (monitor run)",
+  "macro": "SecTwoDFreq",
+  "note": ""
+ },
+ "ppw_required": {
+  "value": 5.0,
+  "display": "5",
+  "units": "points/wavelength",
+  "source": "src/modeling2d.py (PPW_MIN_REQUIRED, enforced in simulate_shot)",
+  "macro": "PpwRequired",
+  "note": ""
+ },
+ "rec_n": {
+  "value": 361,
+  "display": "361",
+  "units": "receivers",
+  "source": "src/run_transfer_modeling.py (REC_X_M)",
+  "macro": "RecN",
+  "note": ""
+ },
+ "rec_x_min": {
+  "value": 200.0,
+  "display": "200",
+  "units": "m",
+  "source": "src/run_transfer_modeling.py (REC_X_M)",
+  "macro": "RecXMin",
+  "note": ""
+ },
+ "rec_x_max": {
+  "value": 3800.0,
+  "display": "3800",
+  "units": "m",
+  "source": "src/run_transfer_modeling.py (REC_X_M)",
+  "macro": "RecXMax",
+  "note": ""
+ },
+ "rec_dx": {
+  "value": 10.0,
+  "display": "10",
+  "units": "m",
+  "source": "src/run_transfer_modeling.py (REC_X_M spacing)",
+  "macro": "RecDx",
+  "note": ""
+ },
+ "src_x": {
+  "value": 2000.0,
+  "display": "2000",
+  "units": "m",
+  "source": "src/run_transfer_modeling.py (SRC_X_M, lens center)",
+  "macro": "SrcX",
+  "note": ""
+ },
+ "rec_depth": {
+  "value": 10.0,
+  "display": "10",
+  "units": "m",
+  "source": "src/modeling2d.py (simulate_shot rec_depth_m default)",
+  "macro": "RecDepth",
+  "note": ""
+ },
+ "src_depth": {
+  "value": 10.0,
+  "display": "10",
+  "units": "m",
+  "source": "src/modeling2d.py (simulate_shot src_depth_m default)",
+  "macro": "SrcDepth",
+  "note": ""
+ },
+ "auc_margin": {
+  "value": 0.02,
+  "display": "0.02",
+  "units": "AUC",
+  "source": "scripts/build_numbers.py (AUC_MARGIN, exceedance and ordering margin)",
+  "macro": "AucMargin",
+  "note": ""
+ },
+ "f_dom_lo": {
+  "value": 15.0,
+  "display": "15",
+  "units": "Hz",
+  "source": "results/detection_grid.csv (f_dom_hz levels)",
+  "macro": "FDomLo",
+  "note": ""
+ },
+ "f_dom_mid": {
+  "value": 30.0,
+  "display": "30",
+  "units": "Hz",
+  "source": "results/detection_grid.csv (f_dom_hz levels)",
+  "macro": "FDomMid",
+  "note": ""
+ },
+ "f_dom_hi": {
+  "value": 45.0,
+  "display": "45",
+  "units": "Hz",
+  "source": "results/detection_grid.csv (f_dom_hz levels)",
+  "macro": "FDomHi",
+  "note": ""
+ },
+ "nrms_lo": {
+  "value": 10.0,
+  "display": "10",
+  "units": "%",
+  "source": "results/detection_grid.csv (lowest nrms_target)",
+  "macro": "NrmsLo",
+  "note": ""
+ },
+ "nrms_hi": {
+  "value": 60.0,
+  "display": "60",
+  "units": "%",
+  "source": "results/detection_grid.csv (highest nrms_target)",
+  "macro": "NrmsHi",
+  "note": ""
+ },
+ "s_operating": {
+  "value": 0.8,
+  "display": "0.8",
+  "units": "-",
+  "source": "results/min_detectable.csv (s_co2_for_thickness_curve)",
+  "macro": "SOperating",
+  "note": ""
+ },
+ "tr_n_pairs": {
+  "value": 8,
+  "display": "8",
+  "units": "thickness-saturation pairs",
+  "source": "results/transfer_1d2d.csv",
+  "macro": "TrNPairs",
+  "note": ""
+ },
+ "ex_cell_f": {
+  "value": 45.0,
+  "display": "45",
+  "units": "Hz",
+  "source": "recomputed: argmax of energy-minus-matched AUC (detection_grid.csv)",
+  "macro": "ExCellF",
+  "note": ""
+ },
+ "ex_cell_nrms": {
+  "value": 60.0,
+  "display": "60",
+  "units": "%",
+  "source": "recomputed: argmax of energy-minus-matched AUC (detection_grid.csv)",
+  "macro": "ExCellNrms",
+  "note": ""
+ },
+ "ex_cell_h": {
+  "value": 2.0,
+  "display": "2",
+  "units": "m",
+  "source": "recomputed: argmax of energy-minus-matched AUC (detection_grid.csv)",
+  "macro": "ExCellH",
+  "note": ""
+ },
+ "ex_cell_s": {
+  "value": 1.0,
+  "display": "1.0",
+  "units": "-",
+  "source": "recomputed: argmax of energy-minus-matched AUC (detection_grid.csv)",
+  "macro": "ExCellS",
+  "note": ""
+ },
+ "sens_band_width_30": {
+  "value": 0.45383333333333353,
+  "display": "0.45",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv (baseline p90 - p10, NRMS 30%)",
+  "macro": "SensBandWidthThirty",
+  "note": ""
+ },
+ "d_matched_60": {
+  "value": 1.5,
+  "display": "+1.5",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DMatchedSixty",
+  "note": ""
+ },
+ "d_bg05_60": {
+  "value": -1.875,
+  "display": "-1.9",
+  "units": "m",
+  "source": "results/sensitivity_oat.csv",
+  "macro": "DBgHalfSixty",
+  "note": ""
+ },
+ "vp_drop_frac_s01": {
+  "value": 79.96381511421397,
+  "display": "80",
+  "units": "%",
+  "source": "results/rockphysics_vs_saturation.csv (share of the S=0.8 Reuss drop)",
+  "macro": "VpDropFracSOne",
+  "note": ""
+ },
+ "vp_drop_frac_s02": {
+  "value": 91.5920235550655,
+  "display": "92",
+  "units": "%",
+  "source": "results/rockphysics_vs_saturation.csv (share of the S=0.8 Reuss drop)",
+  "macro": "VpDropFracSTwo",
+  "note": ""
+ },
+ "cons_vp_drop_pct": {
+  "value": 5.00007509234498,
+  "display": "5",
+  "units": "%",
+  "source": "results/rockphysics_vs_saturation.csv (consolidated sandstone, Reuss)",
+  "macro": "ConsVpDropPct",
+  "note": ""
+ },
+ "matched_dropback_60": {
+  "value": 6,
+  "display": "6",
+  "units": "curves",
+  "source": "recomputed: results/detection_grid.csv (matched, 30 Hz)",
+  "macro": "MatchedDropbackSixty",
+  "note": ""
+ },
+ "matched_dropback_50": {
+  "value": 3,
+  "display": "3",
+  "units": "curves",
+  "source": "recomputed: results/detection_grid.csv (matched, 30 Hz)",
+  "macro": "MatchedDropbackFifty",
+  "note": ""
+ },
+ "matched_curves": {
+  "value": 6,
+  "display": "6",
+  "units": "curves",
+  "source": "results/detection_grid.csv (one P_D curve per saturation)",
+  "macro": "MatchedCurves",
+  "note": ""
+ },
+ "matched_plateau_h_lo": {
+  "value": 2.0,
+  "display": "2",
+  "units": "m",
+  "source": "recomputed: results/detection_grid.csv (matched, 30 Hz, NRMS 60%, S=0.8)",
+  "macro": "MatchedPlateauHLo",
+  "note": ""
+ },
+ "matched_plateau_h_hi": {
+  "value": 5.0,
+  "display": "5",
+  "units": "m",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "MatchedPlateauHHi",
+  "note": ""
+ },
+ "matched_plateau_pd_lo": {
+  "value": 0.75,
+  "display": "0.75",
+  "units": "-",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "MatchedPlateauPdLo",
+  "note": ""
+ },
+ "matched_plateau_pd_hi": {
+  "value": 0.825,
+  "display": "0.83",
+  "units": "-",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "MatchedPlateauPdHi",
+  "note": ""
+ },
+ "mass_min_at_smin": {
+  "value": 51,
+  "display": "51",
+  "units": "combinations",
+  "source": "recomputed: results/detection_grid.csv (energy, matched, generic)",
+  "macro": "MassMinAtSmin",
+  "note": ""
+ },
+ "mass_min_combos": {
+  "value": 54,
+  "display": "54",
+  "units": "combinations",
+  "source": "results/detection_grid.csv (classical detector x frequency x NRMS)",
+  "macro": "MassMinCombos",
+  "note": ""
+ },
+ "exceed_energy_f15": {
+  "value": 2,
+  "display": "2",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "ExceedEnergyFFifteen",
+  "note": ""
+ },
+ "exceed_energy_f30": {
+  "value": 90,
+  "display": "90",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "ExceedEnergyFThirty",
+  "note": ""
+ },
+ "exceed_energy_f45": {
+  "value": 134,
+  "display": "134",
+  "units": "cells",
+  "source": "recomputed: results/detection_grid.csv",
+  "macro": "ExceedEnergyFFortyFive",
+  "note": ""
+ },
+ "exceed_cnn_60": {
+  "value": 166,
+  "display": "166",
+  "units": "cells",
+  "source": "recomputed: detection_grid.csv + detection_cnn.csv",
+  "macro": "ExceedCnnSixty",
+  "note": ""
+ },
+ "cells_per_nrms": {
+  "value": 288,
+  "display": "288",
+  "units": "cells",
+  "source": "results/detection_grid.csv (cells at one NRMS level)",
+  "macro": "CellsPerNrms",
+  "note": ""
+ },
+ "exceed_cnn_60_f15": {
+  "value": 2,
+  "display": "2",
+  "units": "cells",
+  "source": "recomputed: detection_grid.csv + detection_cnn.csv (NRMS 60%, 15 Hz)",
+  "macro": "ExceedCnnSixtyFFifteen",
+  "note": ""
+ },
+ "exceed_cnn_60_f30": {
+  "value": 76,
+  "display": "76",
+  "units": "cells",
+  "source": "recomputed: detection_grid.csv + detection_cnn.csv (NRMS 60%, 30 Hz)",
+  "macro": "ExceedCnnSixtyFThirty",
+  "note": ""
+ },
+ "exceed_cnn_60_f45": {
+  "value": 88,
+  "display": "88",
+  "units": "cells",
+  "source": "recomputed: detection_grid.csv + detection_cnn.csv (NRMS 60%, 45 Hz)",
+  "macro": "ExceedCnnSixtyFFortyFive",
+  "note": ""
+ },
+ "pd_agree_exceed": {
+  "value": 213,
+  "display": "213",
+  "units": "cells",
+  "source": "recomputed: energy P_D >= matched P_D at P_FA 0.05 in the energy-exceedance cells",
+  "macro": "PdAgreeExceed",
+  "note": ""
+ },
+ "auc_se_median": {
+  "value": 0.024230615660629437,
+  "display": "0.02",
+  "units": "AUC",
+  "source": "hanley1982 SE of the matched AUC, median over the energy-exceedance cells",
+  "macro": "AucSeMedian",
+  "note": ""
+ },
+ "auc_se_chance": {
+  "value": 0.04641674147211207,
+  "display": "0.05",
+  "units": "AUC",
+  "source": "hanley1982 SE at AUC = 0.5 (n_test signal, n_null null)",
+  "macro": "AucSeChance",
+  "note": ""
+ },
+ "tr_dauc_excl1m": {
+  "value": 0.006060515873015894,
+  "display": "+0.006",
+  "units": "AUC",
+  "source": "results/transfer_1d2d.csv (thickness > 1 m)",
+  "macro": "TrDaucExclOne",
+  "note": ""
+ },
+ "tr_call_disagree": {
+  "value": 2,
+  "display": "2",
+  "units": "cells",
+  "source": "results/transfer_1d2d.csv (P_D >= 0.9 in one domain only)",
+  "macro": "TrCallDisagree",
+  "note": ""
+ },
+ "h_energy_30_f45": {
+  "value": 1.7333333333333334,
+  "display": "1.7",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HEnergyThirtyFFortyFive",
+  "note": ""
+ },
+ "h_cnn_60_f45": {
+  "value": 1.377777777777778,
+  "display": "1.4",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HCnnSixtyFFortyFive",
+  "note": ""
+ },
+ "h_cnn_60_f15": {
+  "value": 6.888888888888888,
+  "display": "6.9",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HCnnSixtyFFifteen",
+  "note": ""
+ },
+ "h_matched_60_f15": {
+  "value": 6.428571428571429,
+  "display": "6.4",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HMatchedSixtyFFifteen",
+  "note": ""
+ },
+ "h_matched_60_f45": {
+  "value": 2.0,
+  "display": "2.0",
+  "units": "m",
+  "source": "results/min_detectable.csv",
+  "macro": "HMatchedSixtyFFortyFive",
+  "note": ""
+ },
+ "prod_dev_f15_max": {
+  "value": -0.9852106365785716,
+  "display": "-1.0",
+  "units": "NRMS points",
+  "source": "results/achieved_nrms_production.csv (15 Hz, nominal >= 20%)",
+  "macro": "ProdDevFFifteenMax",
+  "note": ""
+ },
+ "prod_dev_hi_min": {
+  "value": 1.8483847777885032,
+  "display": "+1.8",
+  "units": "NRMS points",
+  "source": "results/achieved_nrms_production.csv (30 and 45 Hz, nominal >= 40%)",
+  "macro": "ProdDevHiMin",
+  "note": ""
+ },
+ "static_frac_60_f15": {
+  "value": 5.34375,
+  "display": "5",
+  "units": "% of dominant period",
+  "source": "src/noise.py sigma_shift_s x results/noise_calibration_phase6.csv master_scale (NRMS 60%) x f_d",
+  "macro": "StaticFracSixtyFFifteen",
+  "note": ""
+ },
+ "static_frac_60_f30": {
+  "value": 9.75,
+  "display": "10",
+  "units": "% of dominant period",
+  "source": "src/noise.py sigma_shift_s x results/noise_calibration_phase6.csv master_scale (NRMS 60%) x f_d",
+  "macro": "StaticFracSixtyFThirty",
+  "note": ""
+ },
+ "static_frac_60_f45": {
+  "value": 11.25,
+  "display": "11",
+  "units": "% of dominant period",
+  "source": "src/noise.py sigma_shift_s x results/noise_calibration_phase6.csv master_scale (NRMS 60%) x f_d",
+  "macro": "StaticFracSixtyFFortyFive",
+  "note": ""
+ },
+ "bg_n_earths": {
+  "value": 50,
+  "display": "50",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (n_rep0; realizations.csv)",
+  "macro": "BgNEarths",
+  "note": ""
+ },
+ "bg_n_iid": {
+  "value": 30,
+  "display": "30",
+  "units": "earths re-run with redrawn noise",
+  "source": "background_replicates/summary/numbers.json (n_iid; realizations.csv)",
+  "macro": "BgNIid",
+  "note": ""
+ },
+ "bg_n_all": {
+  "value": 80,
+  "display": "80",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (n_all; realizations.csv)",
+  "macro": "BgNAll",
+  "note": ""
+ },
+ "bg_n_cnn_earths": {
+  "value": 10,
+  "display": "10",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (n_cnn_earths; cnn_values.csv)",
+  "macro": "BgNCnnEarths",
+  "note": ""
+ },
+ "bg_band_ratio_30_min": {
+  "value": 0.7531996828632912,
+  "display": "0.8",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (band_ratio_energy_by_f/30/min; band_vs_earth.csv (recal, energy, NRMS 10-60))",
+  "macro": "BgBandRatioThirtyMin",
+  "note": ""
+ },
+ "bg_band_ratio_30_max": {
+  "value": 1.3071380013596183,
+  "display": "1.3",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (band_ratio_energy_by_f/30/max; band_vs_earth.csv (recal, energy, NRMS 10-60))",
+  "macro": "BgBandRatioThirtyMax",
+  "note": ""
+ },
+ "bg_band_ratio_45_min": {
+  "value": 0.9033753140896078,
+  "display": "0.9",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (band_ratio_energy_by_f/45/min; band_vs_earth.csv (recal, energy, NRMS 10-60))",
+  "macro": "BgBandRatioFortyFiveMin",
+  "note": ""
+ },
+ "bg_band_ratio_45_max": {
+  "value": 1.9215816295204735,
+  "display": "1.9",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (band_ratio_energy_by_f/45/max; band_vs_earth.csv (recal, energy, NRMS 10-60))",
+  "macro": "BgBandRatioFortyFiveMax",
+  "note": ""
+ },
+ "bg_band_ratio_15_min": {
+  "value": 1.4390291145502558,
+  "display": "1.4",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (band_ratio_energy_by_f/15/min; band_vs_earth.csv (recal, energy, NRMS 10-60))",
+  "macro": "BgBandRatioFifteenMin",
+  "note": ""
+ },
+ "bg_band_ratio_15_max": {
+  "value": 4.22724867724868,
+  "display": "4.2",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (band_ratio_energy_by_f/15/max; band_vs_earth.csv (recal, energy, NRMS 10-60))",
+  "macro": "BgBandRatioFifteenMax",
+  "note": ""
+ },
+ "bg_sign_pattern_k": {
+  "value": 28,
+  "display": "28",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R05_sign_pattern_rep0/k; realizations.csv)",
+  "macro": "BgSignPatternK",
+  "note": ""
+ },
+ "bg_overshoot_45_k": {
+  "value": 27,
+  "display": "27",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R37_overshoot_at_45_60/rep0/k; realizations.csv)",
+  "macro": "BgOvershootFortyFiveK",
+  "note": ""
+ },
+ "bg_15_below_30_k": {
+  "value": 79,
+  "display": "79",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R05_15_below_30_at_nominal60/k; realizations.csv rep0 + iid)",
+  "macro": "BgFifteenBelowThirtyK",
+  "note": ""
+ },
+ "bg_dropback_median": {
+  "value": 5.0,
+  "display": "5",
+  "units": "curves",
+  "source": "background_replicates/summary/numbers.json (R76_dropback60/median; realizations.csv rep0 + iid)",
+  "macro": "BgDropbackMedian",
+  "note": ""
+ },
+ "bg_dropback_any_k": {
+  "value": 78,
+  "display": "78",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R76_dropback60/at_least_one/k; realizations.csv rep0 + iid)",
+  "macro": "BgDropbackAnyK",
+  "note": ""
+ },
+ "bg_mono_energy_k": {
+  "value": 50,
+  "display": "50",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R08_monotone_30hz_rep0/energy/k; realizations.csv)",
+  "macro": "BgMonoEnergyK",
+  "note": ""
+ },
+ "bg_mono_matched_k": {
+  "value": 47,
+  "display": "47",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R08_monotone_30hz_rep0/matched/k; realizations.csv)",
+  "macro": "BgMonoMatchedK",
+  "note": ""
+ },
+ "bg_mono_generic_k": {
+  "value": 29,
+  "display": "29",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R08_monotone_30hz_rep0/mismatched/k; realizations.csv)",
+  "macro": "BgMonoGenericK",
+  "note": ""
+ },
+ "bg_matched60_median": {
+  "value": 3.0,
+  "display": "3.0",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R39_matched_30_60_iid_m/median; realizations.csv)",
+  "macro": "BgMatchedSixtyMedian",
+  "note": ""
+ },
+ "bg_matched60_p10": {
+  "value": 2.5828571428571436,
+  "display": "2.6",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R39_matched_30_60_iid_m/p10; realizations.csv)",
+  "macro": "BgMatchedSixtyPTen",
+  "note": ""
+ },
+ "bg_matched60_p90": {
+  "value": 5.8083333333333345,
+  "display": "5.8",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R39_matched_30_60_iid_m/p90; realizations.csv)",
+  "macro": "BgMatchedSixtyPNinety",
+  "note": ""
+ },
+ "bg_generic60_median": {
+  "value": 12.0,
+  "display": "12.0",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R39_generic_30_60_iid_m/median; realizations.csv)",
+  "macro": "BgGenericSixtyMedian",
+  "note": ""
+ },
+ "bg_mass_order_cnn_k": {
+  "value": 4,
+  "display": "4",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R41_three_way_order_cnn/k; cnn_values.csv)",
+  "macro": "BgMassOrderCnnK",
+  "note": ""
+ },
+ "bg_mass_order_cnn_ties": {
+  "value": 2,
+  "display": "2",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R41_three_way_order_cnn/ties; cnn_values.csv)",
+  "macro": "BgMassOrderCnnTies",
+  "note": ""
+ },
+ "bg_mass_matched_below_k": {
+  "value": 71,
+  "display": "71",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R41_matched_below_energy/k; realizations.csv rep0 + iid)",
+  "macro": "BgMassMatchedBelowK",
+  "note": ""
+ },
+ "bg_order_thresh_k": {
+  "value": 80,
+  "display": "80",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R10_order/k; realizations.csv rep0 + iid)",
+  "macro": "BgOrderThreshK",
+  "note": ""
+ },
+ "bg_h60_f15_median": {
+  "value": 9.416666666666668,
+  "display": "9.4",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R10_iid_medians_m/15; realizations.csv)",
+  "macro": "BgHSixtyFifteenMedian",
+  "note": ""
+ },
+ "bg_h60_f30_median": {
+  "value": 4.2666666666666675,
+  "display": "4.3",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R10_iid_medians_m/30; realizations.csv)",
+  "macro": "BgHSixtyThirtyMedian",
+  "note": ""
+ },
+ "bg_h60_f45_median": {
+  "value": 2.8856209150326797,
+  "display": "2.9",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R10_iid_medians_m/45; realizations.csv)",
+  "macro": "BgHSixtyFortyFiveMedian",
+  "note": ""
+ },
+ "bg_h60_f15_min": {
+  "value": 6.4,
+  "display": "6.4",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R10_h15_range_all_m/min; realizations.csv rep0 + iid)",
+  "macro": "BgHSixtyFifteenMin",
+  "note": ""
+ },
+ "bg_h60_f15_max": {
+  "value": 14.0,
+  "display": "14.0",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R10_h15_range_all_m/max; realizations.csv rep0 + iid)",
+  "macro": "BgHSixtyFifteenMax",
+  "note": ""
+ },
+ "bg_pfa_raise_k": {
+  "value": 80,
+  "display": "80",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R11_raise_at_60/k; realizations.csv rep0 + iid)",
+  "macro": "BgPfaRaiseK",
+  "note": ""
+ },
+ "bg_pfa_largest_k": {
+  "value": 59,
+  "display": "59",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R11_largest_at_60/k; realizations.csv rep0 + iid)",
+  "macro": "BgPfaLargestK",
+  "note": ""
+ },
+ "bg_seed_sd_min": {
+  "value": 0.0362618862146948,
+  "display": "0.04",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R13_max_seed_sd_30hz_m/min; cnn_values.csv, max of the NRMS 50 and 60 ensembles per earth)",
+  "macro": "BgSeedSdMin",
+  "note": ""
+ },
+ "bg_seed_sd_max": {
+  "value": 0.4531830295549955,
+  "display": "0.45",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R13_max_seed_sd_30hz_m/max; cnn_values.csv, max of the NRMS 50 and 60 ensembles per earth)",
+  "macro": "BgSeedSdMax",
+  "note": ""
+ },
+ "bg_fulltest_max": {
+  "value": 3.0,
+  "display": "3.0",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R25_fulltest_max_shift_m/max; per_run_values.csv (rep0 earths))",
+  "macro": "BgFulltestMax",
+  "note": ""
+ },
+ "bg_fulltest_outside_k": {
+  "value": 28,
+  "display": "28",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R25_some_shift_outside_band/k; subclaim_checks.json (rep0))",
+  "macro": "BgFulltestOutsideK",
+  "note": ""
+ },
+ "bg_auc_order_k": {
+  "value": 80,
+  "display": "80",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R14_45hz_lost/k; realizations.csv rep0 + iid)",
+  "macro": "BgAucOrderK",
+  "note": ""
+ },
+ "bg_30_matched_ahead_k": {
+  "value": 39,
+  "display": "39",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (mdiff_f30_n60_positive/k; realizations.csv rep0 + iid)",
+  "macro": "BgThirtyMatchedAheadK",
+  "note": ""
+ },
+ "bg_30_lost_count_k": {
+  "value": 73,
+  "display": "73",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (R14_30hz_lost_by_count/k; realizations.csv rep0 + iid)",
+  "macro": "BgThirtyLostCountK",
+  "note": ""
+ },
+ "bg_exceed_f15": {
+  "value": 1.0,
+  "display": "1",
+  "units": "cells",
+  "source": "background_replicates/summary/numbers.json (R47_iid_exceedance_medians/15; realizations.csv)",
+  "macro": "BgExceedFifteen",
+  "note": ""
+ },
+ "bg_exceed_f30": {
+  "value": 68.5,
+  "display": "68.5",
+  "units": "cells",
+  "source": "background_replicates/summary/numbers.json (R47_iid_exceedance_medians/30; realizations.csv)",
+  "macro": "BgExceedThirty",
+  "note": ""
+ },
+ "bg_exceed_f45": {
+  "value": 139.0,
+  "display": "139",
+  "units": "cells",
+  "source": "background_replicates/summary/numbers.json (R47_iid_exceedance_medians/45; realizations.csv)",
+  "macro": "BgExceedFortyFive",
+  "note": ""
+ },
+ "bg_cnn_lower_45_k": {
+  "value": 10,
+  "display": "10",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R78_cnn_lower_45/k; cnn_values.csv)",
+  "macro": "BgCnnLowerFortyFiveK",
+  "note": ""
+ },
+ "bg_matched_lower_15_k": {
+  "value": 9,
+  "display": "9",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R78_matched_lower_15/k; cnn_values.csv)",
+  "macro": "BgMatchedLowerFifteenK",
+  "note": ""
+ },
+ "bg_ratio_matched_min": {
+  "value": 1.1111111111111112,
+  "display": "1.1",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (R16_ratio_over_matched/min; realizations.csv rep0 + iid, 30 Hz, every NRMS (generic finite, denominator above the 1-m floor))",
+  "macro": "BgRatioMatchedMin",
+  "note": ""
+ },
+ "bg_ratio_matched_max": {
+  "value": 10.614035087719298,
+  "display": "10.6",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (R16_ratio_over_matched/max; realizations.csv rep0 + iid, 30 Hz, every NRMS (generic finite, denominator above the 1-m floor))",
+  "macro": "BgRatioMatchedMax",
+  "note": ""
+ },
+ "bg_ratio_energy_min": {
+  "value": 1.5384615384615383,
+  "display": "1.5",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (R16_ratio_over_energy/min; realizations.csv rep0 + iid, 30 Hz, every NRMS (generic finite, denominator above the 1-m floor))",
+  "macro": "BgRatioEnergyMin",
+  "note": ""
+ },
+ "bg_ratio_energy_max": {
+  "value": 6.111111111111112,
+  "display": "6.1",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (R16_ratio_over_energy/max; realizations.csv rep0 + iid, 30 Hz, every NRMS (generic finite, denominator above the 1-m floor))",
+  "macro": "BgRatioEnergyMax",
+  "note": ""
+ },
+ "bg_half_floor_k": {
+  "value": 12,
+  "display": "12",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R57_background_half_at_floor/k; subclaim_checks.json (rep0))",
+  "macro": "BgHalfFloorK",
+  "note": ""
+ },
+ "bg_half_shift_median": {
+  "value": -0.6873015873015871,
+  "display": "-0.69",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R57_d_bg05_30_m/median; per_run_values.csv (rep0 earths))",
+  "macro": "BgHalfShiftMedian",
+  "note": ""
+ },
+ "bg_generic_shift_median": {
+  "value": 5.75,
+  "display": "+5.8",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R28_d_generic_60_m/median; per_run_values.csv (rep0 earths))",
+  "macro": "BgGenericShiftMedian",
+  "note": ""
+ },
+ "bg_voigt_shift_median": {
+  "value": 4.5166666666666675,
+  "display": "+4.5",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (R28_d_voigt_60_m/median; per_run_values.csv (rep0 earths))",
+  "macro": "BgVoigtShiftMedian",
+  "note": ""
+ },
+ "bg_reversal_k": {
+  "value": 38,
+  "display": "38",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (R60_matched_reversal/k; claims_summary.csv D18 (recal))",
+  "macro": "BgReversalK",
+  "note": ""
+ },
+ "bg_anchor_factor_max": {
+  "value": 1.875,
+  "display": "1.88",
+  "units": "x",
+  "source": "background_replicates/summary/numbers.json (R21_anchor_factor_max/max; per_run_values.csv (rep0 earths))",
+  "macro": "BgAnchorFactorMax",
+  "note": ""
+ },
+ "bg_span50_lo": {
+  "value": 1.7735042735042734,
+  "display": "1.8",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (A04_h_matched_50_m/rep0/median; realizations.csv)",
+  "macro": "BgSpanFiftyLo",
+  "note": ""
+ },
+ "bg_span50_hi": {
+  "value": 3.6000000000000005,
+  "display": "3.6",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (A04_h_energy_50_m/rep0/median; realizations.csv)",
+  "macro": "BgSpanFiftyHi",
+  "note": ""
+ },
+ "bg_d16_k": {
+  "value": 10,
+  "display": "10",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (D16_cnn/k; cnn_values.csv)",
+  "macro": "BgDSixteenK",
+  "note": ""
+ },
+ "bg_d16_margin_min": {
+  "value": 0.0515669515669514,
+  "display": "0.05",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (D16_margin_m/min; cnn_values.csv)",
+  "macro": "BgDSixteenMarginMin",
+  "note": ""
+ },
+ "bg_fgain_k": {
+  "value": 70,
+  "display": "70",
+  "units": "realizations",
+  "source": "background_replicates/summary/numbers.json (D05_fgain_gt_repgain/k; realizations.csv rep0 + iid)",
+  "macro": "BgFGainK",
+  "note": ""
+ },
+ "bg_fgain_cnn_k": {
+  "value": 9,
+  "display": "9",
+  "units": "earths",
+  "source": "background_replicates/summary/numbers.json (D05_cnn/k; cnn_values.csv)",
+  "macro": "BgFGainCnnK",
+  "note": ""
+ },
+ "bg_fdrop_median": {
+  "value": 5.00909090909091,
+  "display": "5.0",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (f_drop_iid_m/median; realizations.csv)",
+  "macro": "BgFDropMedian",
+  "note": ""
+ },
+ "bg_fdrop_p10": {
+  "value": 2.533928571428571,
+  "display": "2.5",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (f_drop_iid_m/p10; realizations.csv)",
+  "macro": "BgFDropPTen",
+  "note": ""
+ },
+ "bg_fdrop_p90": {
+  "value": 6.658095238095238,
+  "display": "6.7",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (f_drop_iid_m/p90; realizations.csv)",
+  "macro": "BgFDropPNinety",
+  "note": ""
+ },
+ "bg_fdrop_pub": {
+  "value": 5.5,
+  "display": "5.5",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (f_drop_published_m; realizations.csv energy NRMS 60, 15 minus 30 Hz)",
+  "macro": "BgFDropPub",
+  "note": ""
+ },
+ "bg_fdrop50_pub": {
+  "value": 5.666666666666668,
+  "display": "5.7",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (f_drop50_published_m; realizations.csv energy NRMS 50, 15 minus 30 Hz)",
+  "macro": "BgFDropFiftyPub",
+  "note": ""
+ },
+ "bg_fdrop50_pct": {
+  "value": 93.33333333333333,
+  "display": "93",
+  "units": "%",
+  "source": "background_replicates/summary/numbers.json (f_drop50_published_pct_iid; realizations.csv percentage of iid realizations at or below the published value)",
+  "macro": "BgFDropFiftyPct",
+  "note": ""
+ },
+ "bg_sd_earth_15": {
+  "value": 1.381531620864946,
+  "display": "1.4",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (anova_h_energy_f15_n60/sd_earth; anova_crossed.csv (10 earths x 3 noise draws))",
+  "macro": "BgSdEarthFifteen",
+  "note": ""
+ },
+ "bg_sd_earth_30": {
+  "value": 0.31017464248055254,
+  "display": "0.3",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (anova_h_energy_f30_n60/sd_earth; anova_crossed.csv (10 earths x 3 noise draws))",
+  "macro": "BgSdEarthThirty",
+  "note": ""
+ },
+ "bg_sd_earth_45": {
+  "value": 0.11757340712655161,
+  "display": "0.1",
+  "units": "m",
+  "source": "background_replicates/summary/numbers.json (anova_h_energy_f45_n60/sd_earth; anova_crossed.csv (10 earths x 3 noise draws))",
+  "macro": "BgSdEarthFortyFive",
+  "note": ""
+ },
+ "bg_reversal_iid_k": {
+  "value": 8,
+  "display": "8",
+  "units": "realizations",
+  "source": "background_replicates/summary/realizations.csv (set iid; matched above energy at 30 Hz NRMS 60% and below it at NRMS 30%)",
+  "macro": "BgReversalIidK",
+  "note": ""
+ },
+ "bg_cross_earths": {
+  "value": 10,
+  "display": "10",
+  "units": "earths",
+  "source": "background_replicates/summary/anova_crossed.csv (n_earths)",
+  "macro": "BgCrossEarths",
+  "note": ""
+ },
+ "bg_cross_draws": {
+  "value": 3,
+  "display": "3",
+  "units": "noise draws per earth",
+  "source": "background_replicates/summary/anova_crossed.csv (n_noise)",
+  "macro": "BgCrossDraws",
+  "note": ""
+ },
+ "tr_bg_n": {
+  "value": 20,
+  "display": "20",
+  "units": "realizations",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgN",
+  "note": ""
+ },
+ "tr_bg_disagree_min": {
+  "value": 2,
+  "display": "2",
+  "units": "cells",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgDisagreeMin",
+  "note": ""
+ },
+ "tr_bg_disagree_max": {
+  "value": 4,
+  "display": "4",
+  "units": "cells",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgDisagreeMax",
+  "note": ""
+ },
+ "tr_bg_dauc_min": {
+  "value": 0.0035928819444444684,
+  "display": "+0.004",
+  "units": "AUC",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgDaucMin",
+  "note": ""
+ },
+ "tr_bg_dauc_max": {
+  "value": 0.03866440972222225,
+  "display": "+0.039",
+  "units": "AUC",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgDaucMax",
+  "note": ""
+ },
+ "tr_bg_thin_only_k": {
+  "value": 13,
+  "display": "13",
+  "units": "realizations",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgThinOnlyK",
+  "note": ""
+ },
+ "tr_bg_five_oned_k": {
+  "value": 7,
+  "display": "7",
+  "units": "realizations",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgFiveOneDK",
+  "note": ""
+ },
+ "tr_bg_twentyfive_oned_k": {
+  "value": 4,
+  "display": "4",
+  "units": "realizations",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgTwentyFiveOneDK",
+  "note": ""
+ },
+ "tr_bg_dauc_thick_min": {
+  "value": -0.00702916666666665,
+  "display": "-0.007",
+  "units": "AUC",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgDaucThickMin",
+  "note": ""
+ },
+ "tr_bg_dauc_thick_max": {
+  "value": 0.0013325000000000032,
+  "display": "+0.001",
+  "units": "AUC",
+  "source": "background_replicates/summary/transfer_backgrounds.json",
+  "macro": "TrBgDaucThickMax",
+  "note": ""
+ }
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Repeatability-dependent detection thresholds for time-lapse seismic CO2 monitoring: code and results"
+authors:
+  - family-names: Falowo
+    given-names: Moses
+    orcid: "https://orcid.org/0009-0009-6744-7409"
+version: 1.0.0
+license: MIT

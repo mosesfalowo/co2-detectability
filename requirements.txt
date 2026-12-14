@@ -1,0 +1,17 @@
+# Pinned direct dependencies. Installed and verified
+# on Python 3.12.8, macOS arm64 (Apple M4 Pro), 2026-06-09. Direct deps are
+# pinned exactly; transitive deps resolve per platform (Colab portability).
+numpy==2.4.3
+scipy==1.17.1
+matplotlib==3.10.9
+pandas==3.0.3
+CoolProp==7.2.0
+devito==4.8.21
+scikit-learn==1.9.0
+torch==2.12.0
+pytest==9.0.3
+# Notebook execution; added in Phase 1.
+nbformat==5.10.4
+nbclient==0.11.0
+ipykernel==7.2.0
+python-docx==1.2.0

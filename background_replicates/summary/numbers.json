@@ -1,0 +1,839 @@
+{
+ "_about": "Background-draw replication of the preprint: every number quoted in the proposed journal text and the decomposition paragraph, written by scripts/preprint_background/summarize.py. Stats dicts are median, P10, P90 (linear interpolation), min, max over realizations; counts are k of n.",
+ "complete": {
+  "rep0": true,
+  "iid": true,
+  "pub": true,
+  "cross": true,
+  "pubscale": true,
+  "cnn": true
+ },
+ "numbers": {
+  "n_rep0": {
+   "value": 50,
+   "source": "realizations.csv"
+  },
+  "n_iid": {
+   "value": 30,
+   "source": "realizations.csv"
+  },
+  "n_all": {
+   "value": 80,
+   "source": "realizations.csv"
+  },
+  "n_cnn_earths": {
+   "value": 10,
+   "source": "cnn_values.csv"
+  },
+  "n_cnn_ensembles": {
+   "value": 4,
+   "source": "cnn.py HEADLINE_CELLS"
+  },
+  "gate_published_m": {
+   "value": 1.7647058823529411,
+   "source": "realizations.csv pub rep 0, energy 30 Hz NRMS 20"
+  },
+  "gate_rep0_m": {
+   "value": {
+    "median": 1.7894736842105263,
+    "p10": 1.6923076923076923,
+    "p90": 1.8523809523809522,
+    "min": 1.3333333333333337,
+    "max": 1.8620689655172415,
+    "n": 50,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "gate_iid_m": {
+   "value": {
+    "median": 1.75,
+    "p10": 1.4190476190476193,
+    "p90": 1.84,
+    "min": 1.2000000000000002,
+    "max": 1.8666666666666667,
+    "n": 30,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "h_energy_f30_n60_rep0_m": {
+   "value": {
+    "median": 4.571428571428571,
+    "p10": 4.25,
+    "p90": 4.777777777777778,
+    "min": 3.9166666666666665,
+    "max": 5.75,
+    "n": 50,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "h_energy_f30_n60_iid_m": {
+   "value": {
+    "median": 4.2666666666666675,
+    "p10": 3.870833333333333,
+    "p90": 5.205,
+    "min": 3.75,
+    "max": 5.4,
+    "n": 30,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "band_ratio_energy_by_f": {
+   "value": {
+    "15": {
+     "min": 1.4390291145502558,
+     "max": 4.22724867724868
+    },
+    "30": {
+     "min": 0.7531996828632912,
+     "max": 1.3071380013596183
+    },
+    "45": {
+     "min": 0.9033753140896078,
+     "max": 1.9215816295204735
+    }
+   },
+   "source": "band_vs_earth.csv (recal, energy, NRMS 10-60)"
+  },
+  "orderings_all_realizations": {
+   "value": {
+    "threshold_15_30_45_nrms60": {
+     "k": 80,
+     "n": 80
+    },
+    "exceedances_rise_with_f": {
+     "k": 80,
+     "n": 80
+    },
+    "matched_keeps_auc_15hz_nrms60": {
+     "k": 80,
+     "n": 80
+    },
+    "matched_loses_auc_45hz_nrms60": {
+     "k": 80,
+     "n": 80
+    }
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "f_drop_published_m": {
+   "value": 5.5,
+   "source": "realizations.csv energy NRMS 60, 15 minus 30 Hz"
+  },
+  "f_drop_iid_m": {
+   "value": {
+    "median": 5.00909090909091,
+    "p10": 2.533928571428571,
+    "p90": 6.658095238095238,
+    "min": 2.0666666666666664,
+    "max": 7.590909090909091,
+    "n": 30,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "f_drop_rep0_m": {
+   "value": {
+    "median": 3.908333333333334,
+    "p10": 2.8258333333333336,
+    "p90": 6.125000000000001,
+    "min": 0.8500000000000005,
+    "max": 9.625,
+    "n": 50,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "f_drop50_published_m": {
+   "value": 5.666666666666668,
+   "source": "realizations.csv energy NRMS 50, 15 minus 30 Hz"
+  },
+  "f_drop50_published_pct_iid": {
+   "value": 93.33333333333333,
+   "source": "realizations.csv percentage of iid realizations at or below the published value"
+  },
+  "anova_h_energy_f15_n60": {
+   "value": {
+    "sd_earth": 1.381531620864946,
+    "sd_noise_main": 0.7577240788327996,
+    "sd_inter": 1.2226447167047831,
+    "F_earth": 4.830384425781431,
+    "p_earth": 0.002210815464953053,
+    "df_earth": 9.0,
+    "df_resid": 18.0
+   },
+   "source": "anova_crossed.csv (10 earths x 3 noise draws)"
+  },
+  "anova_h_energy_f30_n60": {
+   "value": {
+    "sd_earth": 0.31017464248055254,
+    "sd_noise_main": 0.22020464125642078,
+    "sd_inter": 0.19003542630847003,
+    "F_earth": 8.992169692999404,
+    "p_earth": 4.7441980283280394e-05,
+    "df_earth": 9.0,
+    "df_resid": 18.0
+   },
+   "source": "anova_crossed.csv (10 earths x 3 noise draws)"
+  },
+  "anova_h_energy_f45_n60": {
+   "value": {
+    "sd_earth": 0.11757340712655161,
+    "sd_noise_main": 0.0,
+    "sd_inter": 0.13346438861422946,
+    "F_earth": 3.328137677866558,
+    "p_earth": 0.014334113179118924,
+    "df_earth": 9.0,
+    "df_resid": 18.0
+   },
+   "source": "anova_crossed.csv (10 earths x 3 noise draws)"
+  },
+  "mdiff_f30_n60_positive": {
+   "value": {
+    "k": 39,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R05_sign_pattern_rep0": {
+   "value": {
+    "k": 28,
+    "n": 50
+   },
+   "source": "realizations.csv"
+  },
+  "R05_sign_pattern_iid": {
+   "value": {
+    "k": 14,
+    "n": 30
+   },
+   "source": "realizations.csv"
+  },
+  "R37_overshoot_at_45_60": {
+   "value": {
+    "rep0": {
+     "k": 27,
+     "n": 50
+    },
+    "iid": {
+     "k": 19,
+     "n": 30
+    }
+   },
+   "source": "realizations.csv"
+  },
+  "R37_overshoot_at_30_60": {
+   "value": {
+    "rep0": {
+     "k": 16,
+     "n": 50
+    },
+    "iid": {
+     "k": 1,
+     "n": 30
+    }
+   },
+   "source": "realizations.csv"
+  },
+  "R05_15_below_30_at_nominal60": {
+   "value": {
+    "k": 79,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R76_dropback60": {
+   "value": {
+    "median": 5.0,
+    "p10": 3.0,
+    "p90": 6.0,
+    "min": 0.0,
+    "max": 6.0,
+    "n": 80,
+    "n_censored": 0,
+    "at_least_one": {
+     "k": 78,
+     "n": 80
+    }
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R08_monotone_30hz_rep0": {
+   "value": {
+    "energy": {
+     "k": 50,
+     "n": 50
+    },
+    "matched": {
+     "k": 47,
+     "n": 50
+    },
+    "mismatched": {
+     "k": 29,
+     "n": 50
+    }
+   },
+   "source": "realizations.csv"
+  },
+  "R13_max_seed_sd_30hz_m": {
+   "value": {
+    "min": 0.0362618862146948,
+    "max": 0.4531830295549955,
+    "k_le_0.14": 5,
+    "n": 10
+   },
+   "source": "cnn_values.csv, max of the NRMS 50 and 60 ensembles per earth"
+  },
+  "R25_fulltest_max_shift_m": {
+   "value": {
+    "n": 50,
+    "n_censored": 0,
+    "median": 0.5,
+    "p10": 0.25681818181818156,
+    "p90": 1.8403846153846168,
+    "min": 0.0999999999999996,
+    "max": 3.0
+   },
+   "source": "per_run_values.csv (rep0 earths)"
+  },
+  "R25_max_shift_location": {
+   "value": {
+    "energy/50": 4,
+    "energy/60": 3,
+    "matched/20": 1,
+    "matched/30": 1,
+    "matched/40": 2,
+    "matched/50": 6,
+    "matched/60": 33
+   },
+   "source": "subclaim_checks.json (rep0)"
+  },
+  "R25_some_shift_outside_band": {
+   "value": {
+    "k": 28,
+    "n": 50
+   },
+   "source": "subclaim_checks.json (rep0)"
+  },
+  "R16_generic_highest_every_nrms": {
+   "value": {
+    "k": 80,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R16_ratio_over_matched": {
+   "value": {
+    "min": 1.1111111111111112,
+    "max": 10.614035087719298
+   },
+   "source": "realizations.csv rep0 + iid, 30 Hz, every NRMS (generic finite, denominator above the 1-m floor)"
+  },
+  "R16_ratio_over_energy": {
+   "value": {
+    "min": 1.5384615384615383,
+    "max": 6.111111111111112
+   },
+   "source": "realizations.csv rep0 + iid, 30 Hz, every NRMS (generic finite, denominator above the 1-m floor)"
+  },
+  "R57_background_half_at_floor": {
+   "value": {
+    "k": 12,
+    "n": 50,
+    "median_h": 1.266666666666667
+   },
+   "source": "subclaim_checks.json (rep0)"
+  },
+  "R57_both_at_floor": {
+   "value": {
+    "k": 9,
+    "n": 50
+   },
+   "source": "subclaim_checks.json (rep0)"
+  },
+  "R57_d_bg05_30_m": {
+   "value": {
+    "n": 50,
+    "n_censored": 0,
+    "median": -0.6873015873015871,
+    "p10": -0.8899999999999999,
+    "p90": -0.4267104542966614,
+    "min": -1.0,
+    "max": -0.3011363636363635
+   },
+   "source": "per_run_values.csv (rep0 earths)"
+  },
+  "A04_h_matched_50_m": {
+   "value": {
+    "rep0": {
+     "median": 1.7735042735042734,
+     "p10": 1.5714285714285716,
+     "p90": 3.3400000000000007,
+     "min": 1.2500000000000002,
+     "max": 3.75,
+     "n": 50,
+     "n_censored": 0
+    },
+    "iid": {
+     "median": 1.9615384615384615,
+     "p10": 1.6936363636363638,
+     "p90": 3.0,
+     "min": 1.5,
+     "max": 4.2,
+     "n": 30,
+     "n_censored": 0
+    }
+   },
+   "source": "realizations.csv"
+  },
+  "A04_h_energy_50_m": {
+   "value": {
+    "rep0": {
+     "median": 3.6000000000000005,
+     "p10": 3.2250000000000005,
+     "p90": 4.033333333333334,
+     "min": 2.909090909090909,
+     "max": 4.500000000000001,
+     "n": 50,
+     "n_censored": 0
+    },
+    "iid": {
+     "median": 3.6000000000000005,
+     "p10": 3.3333333333333335,
+     "p90": 3.836363636363637,
+     "min": 2.888888888888889,
+     "max": 4.333333333333334,
+     "n": 30,
+     "n_censored": 0
+    }
+   },
+   "source": "realizations.csv"
+  },
+  "A04_h_energy_50_published_pct_iid": {
+   "value": 6.666666666666667,
+   "source": "realizations.csv percentage of iid realizations at or below the published 3.0 m"
+  },
+  "A04_cnn_30_50_m": {
+   "value": {
+    "median": 2.258592549923195,
+    "p10": 1.8954163114521172,
+    "p90": 2.6857512585453764,
+    "min": 1.8444444444444443,
+    "max": 2.8714985994397764,
+    "n": 10,
+    "n_censored": 0
+   },
+   "source": "cnn_values.csv"
+  },
+  "A04_span_with_cnn_m": {
+   "value": {
+    "lo": {
+     "median": 1.7321428571428572,
+     "p10": 1.5392857142857146,
+     "p90": 2.23451420890937,
+     "min": 1.2500000000000002,
+     "max": 2.2886904761904763,
+     "n": 10,
+     "n_censored": 0
+    },
+    "hi": {
+     "median": 3.5000000000000004,
+     "p10": 3.0,
+     "p90": 3.808333333333333,
+     "min": 3.0,
+     "max": 4.333333333333334,
+     "n": 10,
+     "n_censored": 0
+    }
+   },
+   "source": "cnn_values.csv"
+  },
+  "A05_minima_at_lowest_s": {
+   "value": {
+    "rep0": {
+     "k": 40,
+     "n": 50
+    },
+    "iid": {
+     "k": 22,
+     "n": 30
+    }
+   },
+   "source": "realizations.csv"
+  },
+  "R10_order": {
+   "value": {
+    "k": 80,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R10_iid_medians_m": {
+   "value": {
+    "15": 9.416666666666668,
+    "30": 4.2666666666666675,
+    "45": 2.8856209150326797
+   },
+   "source": "realizations.csv"
+  },
+  "R10_h15_range_all_m": {
+   "value": {
+    "min": 6.4,
+    "max": 14.0
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R11_raise_at_60": {
+   "value": {
+    "k": 80,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R11_largest_at_60": {
+   "value": {
+    "k": 59,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R39_matched_30_60_iid_m": {
+   "value": {
+    "median": 3.0,
+    "p10": 2.5828571428571436,
+    "p90": 5.8083333333333345,
+    "min": 1.8666666666666667,
+    "max": 7.500000000000001,
+    "n": 30,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "R39_generic_30_60_iid_m": {
+   "value": {
+    "median": 12.0,
+    "p10": 10.0,
+    "p90": 16.337500000000006,
+    "min": 9.2,
+    "max": "inf",
+    "n": 30,
+    "n_censored": 2
+   },
+   "source": "realizations.csv"
+  },
+  "R41_three_way_order_cnn": {
+   "value": {
+    "k": 4,
+    "n": 10,
+    "ties": 2
+   },
+   "source": "cnn_values.csv"
+  },
+  "R41_matched_below_energy": {
+   "value": {
+    "k": 71,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R14_45hz_lost": {
+   "value": {
+    "k": 80,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R14_15hz_kept": {
+   "value": {
+    "k": 80,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R14_30hz_lost_by_count": {
+   "value": {
+    "k": 73,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R47_iid_exceedance_medians": {
+   "value": {
+    "15": 1.0,
+    "30": 68.5,
+    "45": 139.0
+   },
+   "source": "realizations.csv"
+  },
+  "R47_order": {
+   "value": {
+    "k": 80,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "R78_cnn_lower_45": {
+   "value": {
+    "k": 10,
+    "n": 10
+   },
+   "source": "cnn_values.csv"
+  },
+  "R78_matched_lower_15": {
+   "value": {
+    "k": 9,
+    "n": 10
+   },
+   "source": "cnn_values.csv"
+  },
+  "R78_tie_15": {
+   "value": 1,
+   "source": "cnn_values.csv"
+  },
+  "R78_margin_45_m": {
+   "value": {
+    "median": 4.140842490842491,
+    "p10": 0.39033429533429487,
+    "p90": 5.593333333333333,
+    "min": 0.19814814814814796,
+    "max": 6.433333333333334,
+    "n": 10,
+    "n_censored": 0
+   },
+   "source": "cnn_values.csv"
+  },
+  "R28_d_generic_60_m": {
+   "value": {
+    "n": 50,
+    "n_censored": 0,
+    "median": 5.75,
+    "p10": 5.158333333333333,
+    "p90": 9.61547619047619,
+    "min": 4.666666666666667,
+    "max": 15.6
+   },
+   "source": "per_run_values.csv (rep0 earths)"
+  },
+  "R28_d_voigt_60_m": {
+   "value": {
+    "n": 50,
+    "n_censored": 4,
+    "median": 4.5166666666666675,
+    "p10": 2.55,
+    "p90": 6.46,
+    "min": 2.4166666666666674,
+    "max": "inf"
+   },
+   "source": "per_run_values.csv (rep0 earths)"
+  },
+  "R60_matched_reversal": {
+   "value": {
+    "k": 38,
+    "n": 50
+   },
+   "source": "claims_summary.csv D18 (recal)"
+  },
+  "D05_fgain_gt_repgain": {
+   "value": {
+    "k": 70,
+    "n": 80
+   },
+   "source": "realizations.csv rep0 + iid"
+  },
+  "D05_cnn": {
+   "value": {
+    "k": 9,
+    "n": 10
+   },
+   "source": "cnn_values.csv"
+  },
+  "D16_cnn": {
+   "value": {
+    "k": 10,
+    "n": 10
+   },
+   "source": "cnn_values.csv"
+  },
+  "D16_margin_m": {
+   "value": {
+    "median": 0.3497544122544122,
+    "p10": 0.11467317867317858,
+    "p90": 0.6460606060606061,
+    "min": 0.0515669515669514,
+    "max": 0.7333333333333334,
+    "n": 10,
+    "n_censored": 0
+   },
+   "source": "cnn_values.csv"
+  },
+  "D02_cnn": {
+   "value": {
+    "k": 10,
+    "n": 10
+   },
+   "source": "cnn_values.csv"
+  },
+  "R21_anchor_factor_max": {
+   "value": {
+    "n": 50,
+    "n_censored": 0,
+    "median": 1.4085398003195395,
+    "p10": 1.4085398003195395,
+    "p90": 1.666666666666667,
+    "min": 1.4085398003195395,
+    "max": 1.875
+   },
+   "source": "per_run_values.csv (rep0 earths)"
+  },
+  "R61_worst_observable": {
+   "value": {
+    "pushdown_over_90m_S1_ms": 42,
+    "min_detectable_thickness_m": 8
+   },
+   "source": "subclaim_checks.json (rep0)"
+  },
+  "pub_x4_h_energy_f45_n60_m": {
+   "value": {
+    "median": 2.6794871794871797,
+    "p10": 2.645454545454546,
+    "p90": 2.697692307692308,
+    "min": 2.6363636363636367,
+    "max": 2.7,
+    "n": 4,
+    "n_censored": 0
+   },
+   "source": "realizations.csv set pub"
+  },
+  "pub_x4_h_energy_f15_n60_m": {
+   "value": {
+    "median": 9.607142857142858,
+    "p10": 7.75,
+    "p90": 9.914285714285715,
+    "min": 7.0,
+    "max": 10.0,
+    "n": 4,
+    "n_censored": 0
+   },
+   "source": "realizations.csv set pub"
+  },
+  "iid_h_energy_f45_n60_m": {
+   "value": {
+    "median": 2.8856209150326797,
+    "p10": 2.75,
+    "p90": 3.2500000000000004,
+    "min": 2.6363636363636367,
+    "max": 3.5714285714285716,
+    "n": 30,
+    "n_censored": 0
+   },
+   "source": "realizations.csv"
+  },
+  "verdict_rule_cp_all_cnn_earths": {
+   "value": {
+    "k": 10,
+    "n": 10,
+    "lo": 0.6915028921812392,
+    "hi": 1.0
+   },
+   "source": "Clopper-Pearson 95% interval for k = n = number of CNN earths"
+  },
+  "cnn_table": {
+   "value": {
+    "A06_exc_cnn_60": {
+     "median": 154.5,
+     "p10": 140.0,
+     "p90": 163.4,
+     "min": 140.0,
+     "max": 167.0,
+     "n": 10,
+     "n_censored": 0
+    },
+    "R39_cnn_30_60_m": {
+     "median": 2.9321199633699635,
+     "p10": 2.413333333333334,
+     "p90": 3.4315476190476195,
+     "min": 2.3833333333333337,
+     "max": 3.5654761904761902,
+     "n": 10,
+     "n_censored": 0
+    },
+    "R78_cnn_45_60_m": {
+     "median": 1.510822510822511,
+     "p10": 1.0,
+     "p90": 1.6934981684981687,
+     "min": 1.0,
+     "max": 1.7183150183150184,
+     "n": 10,
+     "n_censored": 0
+    },
+    "R78_matched_45_60_m": {
+     "median": 5.5,
+     "p10": 1.9288888888888887,
+     "p90": 7.05,
+     "min": 1.8888888888888888,
+     "max": 7.5,
+     "n": 10,
+     "n_censored": 0
+    },
+    "R78_margin_15_m": {
+     "median": 1.7750000000000004,
+     "p10": 1.0300000000000002,
+     "p90": 2.2657575757575747,
+     "min": 0.0,
+     "max": 3.1575757575757573,
+     "n": 10,
+     "n_censored": 0
+    },
+    "D02_cnn_gain_30_m": {
+     "median": 2.0762716450216447,
+     "p10": 0.8344047619047623,
+     "p90": 2.1942857142857135,
+     "min": 0.8333333333333326,
+     "max": 2.25,
+     "n": 10,
+     "n_censored": 0
+    },
+    "D02_rep_gain_30_m": {
+     "median": 2.6666906682027647,
+     "p10": 2.366233766233766,
+     "p90": 2.773103448275862,
+     "min": 2.321428571428571,
+     "max": 2.8,
+     "n": 10,
+     "n_censored": 0
+    },
+    "D16_cnn_gain_45_m": {
+     "median": 1.4449467199467199,
+     "p10": 1.1892231842231842,
+     "p90": 1.7583333333333333,
+     "min": 1.0870370370370368,
+     "max": 1.8333333333333337,
+     "n": 10,
+     "n_censored": 0
+    },
+    "D16_rep_gain_45_m": {
+     "median": 1.101923076923077,
+     "p10": 0.9931623931623931,
+     "p90": 1.1618616677440208,
+     "min": 0.9316239316239312,
+     "max": 1.1900452488687785,
+     "n": 10,
+     "n_censored": 0
+    },
+    "D16_margin_m": {
+     "median": 0.3497544122544122,
+     "p10": 0.11467317867317858,
+     "p90": 0.6460606060606061,
+     "min": 0.0515669515669514,
+     "max": 0.7333333333333334,
+     "n": 10,
+     "n_censored": 0
+    }
+   },
+   "source": "cnn_values.csv (retrained earths; median, P10, P90, min, max)"
+  }
+ }
+}

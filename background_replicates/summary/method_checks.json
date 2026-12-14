@@ -1,0 +1,308 @@
+{
+ "pubkey_at_own_frequency": {
+  "pubkey_15": {
+   "detection_grid.csv": {
+    "rows": 1728,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "min_detectable.csv": {
+    "rows": 36,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "noise_calibration_phase6.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "achieved_nrms_production.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   }
+  },
+  "pubkey_30": {
+   "detection_grid.csv": {
+    "rows": 1728,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "min_detectable.csv": {
+    "rows": 36,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "noise_calibration_phase6.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "achieved_nrms_production.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   }
+  },
+  "pubkey_45": {
+   "detection_grid.csv": {
+    "rows": 1728,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "min_detectable.csv": {
+    "rows": 36,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "noise_calibration_phase6.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "achieved_nrms_production.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   }
+  },
+  "pubscale_pubkey_15": {
+   "detection_grid.csv": {
+    "rows": 1728,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "min_detectable.csv": {
+    "rows": 36,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "noise_calibration_phase6.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "achieved_nrms_production.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   }
+  },
+  "pubscale_pubkey_30": {
+   "detection_grid.csv": {
+    "rows": 1728,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "min_detectable.csv": {
+    "rows": 36,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "noise_calibration_phase6.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "achieved_nrms_production.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   }
+  },
+  "pubscale_pubkey_45": {
+   "detection_grid.csv": {
+    "rows": 1728,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "min_detectable.csv": {
+    "rows": 36,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "noise_calibration_phase6.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   },
+   "achieved_nrms_production.csv": {
+    "rows": 6,
+    "max_abs_diff": 0.0,
+    "nan_mismatch": 0,
+    "ok": true
+   }
+  }
+ },
+ "pubkey_ok": true,
+ "invariants": {
+  "runs_checked": 160,
+  "violations": [],
+  "ok": true
+ },
+ "selfcheck": [
+  {
+   "mode": "published",
+   "noise_rep": 0,
+   "changed": [
+    "src.detect.RESULTS_DIR",
+    "src.field_anchor.RESULTS_DIR",
+    "src.run_classical_fulltest.RESULTS_DIR",
+    "src.run_phase6_analysis.RESULTS_DIR",
+    "src.run_phase6_analysis.cnn_min_detectable",
+    "src.run_phase6_grid.RESULTS_DIR",
+    "src.run_production_nrms.RESULTS_DIR",
+    "src.run_transfer_detection.RESULTS_DIR",
+    "src.sensitivity.RESULTS_DIR"
+   ],
+   "unexpected": [],
+   "missing": [],
+   "background": {
+    "15": {
+     "window_rms_over_ref": 0.49999999999999994,
+     "equals_published": true
+    },
+    "30": {
+     "window_rms_over_ref": 0.5000000000000001,
+     "equals_published": true
+    },
+    "45": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": true
+    }
+   },
+   "ok": true
+  },
+  {
+   "mode": "earth:0",
+   "noise_rep": 0,
+   "changed": [
+    "src.detect.RESULTS_DIR",
+    "src.detect._background_trace",
+    "src.field_anchor.RESULTS_DIR",
+    "src.run_classical_fulltest.RESULTS_DIR",
+    "src.run_phase6_analysis.RESULTS_DIR",
+    "src.run_phase6_analysis.cnn_min_detectable",
+    "src.run_phase6_grid.RESULTS_DIR",
+    "src.run_phase6_grid.build_signal_library",
+    "src.run_production_nrms.RESULTS_DIR",
+    "src.run_transfer_detection.RESULTS_DIR",
+    "src.sensitivity.RESULTS_DIR",
+    "src.sensitivity._background_trace"
+   ],
+   "unexpected": [],
+   "missing": [],
+   "background": {
+    "15": {
+     "window_rms_over_ref": 0.5000000000000001,
+     "equals_published": false
+    },
+    "30": {
+     "window_rms_over_ref": 0.5000000000000002,
+     "equals_published": false
+    },
+    "45": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": false
+    }
+   },
+   "ok": true
+  },
+  {
+   "mode": "pubkey:30",
+   "noise_rep": 0,
+   "changed": [
+    "src.detect.RESULTS_DIR",
+    "src.detect._background_trace",
+    "src.field_anchor.RESULTS_DIR",
+    "src.run_classical_fulltest.RESULTS_DIR",
+    "src.run_phase6_analysis.RESULTS_DIR",
+    "src.run_phase6_analysis.cnn_min_detectable",
+    "src.run_phase6_grid.RESULTS_DIR",
+    "src.run_phase6_grid.build_signal_library",
+    "src.run_production_nrms.RESULTS_DIR",
+    "src.run_transfer_detection.RESULTS_DIR",
+    "src.sensitivity.RESULTS_DIR",
+    "src.sensitivity._background_trace"
+   ],
+   "unexpected": [],
+   "missing": [],
+   "background": {
+    "15": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": false
+    },
+    "30": {
+     "window_rms_over_ref": 0.5000000000000001,
+     "equals_published": true
+    },
+    "45": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": false
+    }
+   },
+   "ok": true
+  },
+  {
+   "mode": "earth:20",
+   "noise_rep": 120,
+   "changed": [
+    "src.detect.RESULTS_DIR",
+    "src.detect._background_trace",
+    "src.detect.cell_rng",
+    "src.field_anchor.RESULTS_DIR",
+    "src.run_classical_fulltest.RESULTS_DIR",
+    "src.run_phase6_analysis.RESULTS_DIR",
+    "src.run_phase6_analysis.cnn_min_detectable",
+    "src.run_phase6_grid.RESULTS_DIR",
+    "src.run_phase6_grid.build_signal_library",
+    "src.run_production_nrms.RESULTS_DIR",
+    "src.run_production_nrms.cell_rng",
+    "src.run_transfer_detection.RESULTS_DIR",
+    "src.sensitivity.RESULTS_DIR",
+    "src.sensitivity._background_trace"
+   ],
+   "unexpected": [],
+   "missing": [],
+   "background": {
+    "15": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": false
+    },
+    "30": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": false
+    },
+    "45": {
+     "window_rms_over_ref": 0.5,
+     "equals_published": false
+    }
+   },
+   "ok": true
+  }
+ ],
+ "ok": true
+}

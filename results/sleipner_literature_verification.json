@@ -1,0 +1,599 @@
+{
+ "date": "2026-06-10",
+ "findings": [
+  {
+   "observable": "doi_williams2012",
+   "value_text": "10.1190/geo2011-0449.1",
+   "units": "DOI (not a physical quantity)",
+   "context": "Bibliographic verification only. DOI of Williams & Chadwick (2012) Geophysics paper on quantitative seismic analysis of a thin CO2 layer in the Sleipner injection plume. Verified against the Crossref API record for the DOI; all fields below are as displayed in that record. Found via Crossref bibliographic query https://api.crossref.org/works?query.bibliographic=Quantitative+seismic+analysis+thin+layer+CO2+Sleipner&rows=5, then confirmed at the per-DOI record URL.",
+   "quote": "DOI: \"10.1190/geo2011-0449.1\"; Title: \"Quantitative seismic analysis of a thin layer of CO2 in the Sleipner injection plume\"; Authors: \"Gareth\" (given), \"Williams\" (family); \"Andrew\" (given), \"Chadwick\" (family); Container-title: \"Geophysics\"; Volume: \"77\"; Issue: \"6\"; Page: \"R245-R256\"; Publisher: \"Society of Exploration Geophysicists\"; Published Year: 2012",
+   "quote_location": "Crossref API JSON record fields (message.DOI, message.title, message.author, message.container-title, message.volume, message.issue, message.page, message.publisher) at https://api.crossref.org/works/10.1190/geo2011-0449.1",
+   "citation": {
+    "authors": "Williams, Gareth; Chadwick, Andrew",
+    "year": 2012,
+    "title": "Quantitative seismic analysis of a thin layer of CO2 in the Sleipner injection plume",
+    "venue": "Geophysics (Society of Exploration Geophysicists)",
+    "volume_pages": "77(6), R245-R256",
+    "doi_as_displayed": "10.1190/geo2011-0449.1"
+   },
+   "verification": {
+    "status": "metadata-only-unverified-value",
+    "source_url_fetched": "https://api.crossref.org/works/10.1190/geo2011-0449.1",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1190/geo2011-0449.1 (per-DOI Crossref record; also surfaced as Work 1 in https://api.crossref.org/works?query.bibliographic=Quantitative+seismic+analysis+thin+layer+CO2+Sleipner&rows=5). Note: the 'value' here IS the bibliographic metadata (the DOI), and it appears verbatim in the fetched Crossref record; 'metadata-only' reflects that no full text was fetched, as this target was bibliographic verification only."
+   },
+   "vintage_or_years": "Publication year 2012 (bibliographic item, not a survey measurement)"
+  },
+  {
+   "observable": "doi_portier2005",
+   "value_text": "10.1016/j.chemgeo.2004.12.007",
+   "units": "DOI (not a physical quantity)",
+   "context": "Bibliographic verification only. DOI of Portier & Rochelle (2005) Chemical Geology paper on CO2 solubility modelling applied to the Utsira Formation at Sleipner. Verified against the Crossref API record for the DOI; all fields below are as displayed in that record. Caveat: the Crossref title field reads 'Modelling CO2 solubility in pure water and NaCl-type waters from 0 to 300 \u00b0C and from 1 to 300 bar' with no subtitle field present, i.e. the subtitle 'Application to the Utsira Formation at Sleipner' used in the manuscript's reference does NOT appear in the Crossref record; the full printed title was not checked against the publisher page. Found via Crossref bibliographic query https://api.crossref.org/works?query.bibliographic=Modelling+CO2+solubility+pure+water+NaCl+waters+Utsira+Formation+Sleipner&rows=5, then confirmed at the per-DOI record URL.",
+   "quote": "DOI: \"10.1016/j.chemgeo.2004.12.007\"; Title: \"Modelling CO2 solubility in pure water and NaCl-type waters from 0 to 300 \u00b0C and from 1 to 300 bar\"; Subtitle: none present; Authors: Sandrine Portier; Christopher Rochelle; Container-Title: \"Chemical Geology\"; Volume: 217; Issue: \"3-4\"; Pages: \"187-199\"; Publisher: \"Elsevier BV\"; Published Year: 2005",
+   "quote_location": "Crossref API JSON record fields (message.DOI, message.title, message.author, message.container-title, message.volume, message.issue, message.page, message.publisher) at https://api.crossref.org/works/10.1016/j.chemgeo.2004.12.007",
+   "citation": {
+    "authors": "Portier, Sandrine; Rochelle, Christopher",
+    "year": 2005,
+    "title": "Modelling CO2 solubility in pure water and NaCl-type waters from 0 to 300 \u00b0C and from 1 to 300 bar (Crossref title field; subtitle 'Application to the Utsira Formation at Sleipner' not present in the Crossref record)",
+    "venue": "Chemical Geology (Elsevier BV)",
+    "volume_pages": "217(3-4), 187-199",
+    "doi_as_displayed": "10.1016/j.chemgeo.2004.12.007"
+   },
+   "verification": {
+    "status": "metadata-only-unverified-value",
+    "source_url_fetched": "https://api.crossref.org/works/10.1016/j.chemgeo.2004.12.007",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1016/j.chemgeo.2004.12.007 (per-DOI Crossref record; also surfaced as Work 1 in https://api.crossref.org/works?query.bibliographic=Modelling+CO2+solubility+pure+water+NaCl+waters+Utsira+Formation+Sleipner&rows=5). Note: the 'value' here IS the bibliographic metadata (the DOI), and it appears verbatim in the fetched Crossref record; 'metadata-only' reflects that no full text was fetched, as this target was bibliographic verification only."
+   },
+   "vintage_or_years": "Publication year 2005 (bibliographic item, not a survey measurement)"
+  },
+  {
+   "observable": "top_to_base_reflection_amplitude_ratio",
+   "value_text": "varies between approximately 1.05 and 1.8 but with a well-defined mode of ~1.35 and a mean of 1.37; taken as R_TOP / R_BASE = 1.37",
+   "value_numeric": 1.37,
+   "value_range": "approximately 1.05 to 1.8",
+   "units": "dimensionless (amplitude ratio)",
+   "context": "Ratio of seismic reflection amplitudes from the top and base of the topmost CO2 layer in the Sleipner plume, measured on high-resolution 2D line STO698-07001 (acquired 2006) in the central part of the layer where the tuning thickness is exceeded and top and base reflections are temporally separated; used as R_TOP/R_BASE to solve for the impedance of the CO2-saturated sand.",
+   "quote": "The ratio of the amplitudes of the reflections from the top and base of the layer was measured for the central part of STO698-07001 where the tuning thickness is exceeded. It varies between approximately 1.05 and 1.8 but with a well-defined mode of ~1.35 and a mean of 1.37 (Figure 18b). The variation will likely reflect minor lateral changes in acoustic properties but is principally due to noise. Taking this ratio as approximating to R_TOP / R_BASE we can say: R_TOP / R_BASE = 1.37",
+   "quote_location": "Section 'CO2 LAYER VELOCITY', page 17 of 49 of the author-accepted manuscript (NORA deposit; published version Geophysics 77(6), R245-R256)",
+   "vintage_or_years": "2006 high-resolution 2D survey (baseline 3D 1994; repeats 1999, 2001, 2004, 2006, 2008, 2010)",
+   "citation": {
+    "authors": "Gareth Williams, Andrew Chadwick",
+    "year": 2012,
+    "title": "Quantitative seismic analysis of a thin layer of CO2 in the Sleipner injection plume",
+    "venue": "Geophysics",
+    "volume_pages": "77(6), R245-R256",
+    "doi_as_displayed": "10.1190/geo2011-0449.1"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/500281/1/final_proof_1.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1190/geo2011-0449.1 and https://nora.nerc.ac.uk/id/eprint/500281/"
+   }
+  },
+  {
+   "observable": "acoustic_impedance_caprock_co2_sand_brine_sand",
+   "value_text": "A1 = 4.88 x 10^6 ms-1.kgm-3 (caprock); A3 = 4.20 x 10^6 ms-1.kgm-3 (water-saturated sand); A2 = 2.85 x 10^6 ms-1.kgm-3 (CO2-saturated sand, derived)",
+   "units": "m s^-1 kg m^-3 (acoustic impedance)",
+   "context": "Acoustic impedances controlling the reflection coefficients at the top (R_TOP=(A1-A2)/(A1+A2)) and base (R_BASE=(A2-A3)/(A2+A3)) of the topmost Sleipner CO2 layer. A1 and A3 from well-log Vp and density (Table 1); A2 obtained by inverting the measured top/base amplitude ratio R_TOP/R_BASE = 1.37 via the quadratic in Equations 6-8.",
+   "quote": "Measured values of VP and density (Table 1) give acoustic impedances for the caprock and water-saturated Utsira Sand as follows: A1 = 4.88 x 10^6 ms-1.kgm-3 A3 = 4.20 x 10^6 ms-1.kgm-3 From these the acoustic impedance of the CO2 -saturated sand is given by the positive solution of the quadratic: A2 = 2.85 x 10^6 ms-1.kgm-3",
+   "quote_location": "Section 'CO2 LAYER VELOCITY', page 17 of 49 of the author-accepted manuscript (NORA deposit; published version Geophysics 77(6), R245-R256). Superscript '10^6' printed as 10 with exponent 6 in the PDF.",
+   "vintage_or_years": "2006 high-resolution 2D survey; well-log properties from wells around Sleipner",
+   "citation": {
+    "authors": "Gareth Williams, Andrew Chadwick",
+    "year": 2012,
+    "title": "Quantitative seismic analysis of a thin layer of CO2 in the Sleipner injection plume",
+    "venue": "Geophysics",
+    "volume_pages": "77(6), R245-R256",
+    "doi_as_displayed": "10.1190/geo2011-0449.1"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/500281/1/final_proof_1.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1190/geo2011-0449.1"
+   }
+  },
+  {
+   "observable": "co2_layer_velocity_from_reflectivity",
+   "value_text": "VP values for the CO2-saturated sand of 1474 and 1464 ms-1 (for CO2 saturations of 0.9 and 0.8); abstract states 'values of around 1470 ms-1'",
+   "value_numeric": 1470,
+   "value_range": "1464 to 1474 ms-1",
+   "units": "m/s",
+   "context": "P-wave velocity of the CO2-saturated sand in the topmost Sleipner CO2 layer, derived directly from measured top and base reflectivity of the layer (impedance A2 = 2.85 x 10^6 combined with whole-rock densities for saturations 0.9 and 0.8); quoted as an independent calibration of rock-physics velocity predictions.",
+   "quote": "Again using the parameters from Table 1, CO2 saturations of 0.9 and 0.8 give whole-rock densities of 1934 and 1947 kgm-3 respectively. These translate into VP values for the CO2 - saturated sand of 1474 and 1464 ms-1 respectively. This is in good agreement with the values determined from the rock physics (Figure 8) and provides an independent calibration of the rock physics velocity calculation.",
+   "quote_location": "Page 18 of 49 of the author-accepted manuscript (end of 'CO2 LAYER VELOCITY' section); the abstract (pages 1-2) states 'Direct measurements of reflectivity from the top and the base of the layer permit calculation of layer velocity, with values of around 1470 ms-1, in reasonable agreement with existing rock physics estimates.'",
+   "vintage_or_years": "2006 high-resolution 2D survey",
+   "citation": {
+    "authors": "Gareth Williams, Andrew Chadwick",
+    "year": 2012,
+    "title": "Quantitative seismic analysis of a thin layer of CO2 in the Sleipner injection plume",
+    "venue": "Geophysics",
+    "volume_pages": "77(6), R245-R256",
+    "doi_as_displayed": "10.1190/geo2011-0449.1"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/500281/1/final_proof_1.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1190/geo2011-0449.1"
+   }
+  },
+  {
+   "observable": "pwave_impedance_reduction_in_plume",
+   "value_text": "strong reduction in P-wave impedances, locally to less than 2500 m.s-1.g.cm-3, compared with around 4000 m.s-1.g.cm-3 in the virgin aquifer",
+   "value_range": "<2500 vs ~4000 m.s-1.g.cm-3 (roughly a 35-40% impedance reduction)",
+   "units": "m s^-1 g cm^-3 (acoustic impedance)",
+   "context": "P-wave impedance within the Sleipner CO2 plume versus the virgin Utsira aquifer, from model-based pre-stack stratigraphic inversion of the 1994 (baseline) and 2006 (after 8.4 Mt CO2 injected) time-lapse seismic datasets, shown on crossline XL1145. This impedance contrast is the driver of the observed reflection-amplitude brightening.",
+   "quote": "Within the impedance cube on XL1145 (Figure 3), the CO2 plume is seen clearly as a strong reduction in P-wave impedances, locally to less than 2500 m.s-1.g.cm-3 , compared with around 4000 m.s-1.g.cm-3 in the virgin aquifer.",
+   "quote_location": "Section 'Discussion of results', page 5 of 12 of the author-accepted manuscript (NORA deposit; published version The Leading Edge 29(2), 170-177)",
+   "vintage_or_years": "1994 baseline and 2006 repeat (8.4 Mt CO2 injected)",
+   "citation": {
+    "authors": "Andy Chadwick, Gareth Williams, Nicolas Delepine, Vincent Clochard, Karine Labat, Susan Sturton, Maike-L Buddensiek, Menno Dillen, Michael Nickel, Anne Louise Lima, Rob Arts, Filip Neele, Giuliana Rossi",
+    "year": 2010,
+    "title": "Quantitative analysis of time-lapse seismic monitoring data at the Sleipner CO2 storage operation",
+    "venue": "The Leading Edge",
+    "volume_pages": "29(2), 170-177",
+    "doi_as_displayed": "10.1190/1.3304820"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/9418/1/Sleipner_TLE_v7_revised.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1190/1.3304820 and https://nora.nerc.ac.uk/id/eprint/9418/"
+   }
+  },
+  {
+   "observable": "avo_reflection_coefficient_tuning_minimum",
+   "value_text": "reflection coefficients first become more negative, with a minimum value at a thickness of 7.5 m; plume reflections arise from thin (mostly < 8 m thick) CO2 layers",
+   "value_numeric": 7.5,
+   "units": "m (CO2 layer thickness at reflection-coefficient minimum / tuning)",
+   "context": "Modeled AVO reference reflection-coefficient curves for a Sleipner CO2 layer beneath a 5-m-thick shale, with all other parameters varied randomly within ranges reasonable for Sleipner: the composite (tuned) reflection coefficient is most negative (strongest) at 7.5 m layer thickness, matching the tuning thickness of earlier amplitude-thickness work. The paper also states the plume is imaged as bright reflections from thin (mostly < 8 m thick) tuned CO2 layers.",
+   "quote": "As the CO2 layer thickness increases, the reflection coefficients first become more negative, with a minimum value at a thickness of 7.5 m, similar to the tuning thickness from Chadwick et al. (2005).",
+   "quote_location": "Section 'AVO analysis', page 8 of 12 of the author-accepted manuscript; the '< 8 m' layer statement ('The reflections mostly comprise tuned wavelets arising from thin (mostly < 8 m thick) layers of CO2 trapped beneath very thin intra-reservoir mudstones and the reservoir caprock.') is on page 1 (introduction)",
+   "vintage_or_years": "AVO modeling for Sleipner conditions; time-lapse surveys 1994, 1999, 2001, 2002, 2004, 2006, 2008",
+   "citation": {
+    "authors": "Andy Chadwick, Gareth Williams, Nicolas Delepine, Vincent Clochard, Karine Labat, Susan Sturton, Maike-L Buddensiek, Menno Dillen, Michael Nickel, Anne Louise Lima, Rob Arts, Filip Neele, Giuliana Rossi",
+    "year": 2010,
+    "title": "Quantitative analysis of time-lapse seismic monitoring data at the Sleipner CO2 storage operation",
+    "venue": "The Leading Edge",
+    "volume_pages": "29(2), 170-177",
+    "doi_as_displayed": "10.1190/1.3304820"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/9418/1/Sleipner_TLE_v7_revised.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1190/1.3304820"
+   }
+  },
+  {
+   "observable": "tuned_amplitude_maximum_and_vp_reduction",
+   "value_text": "negative amplitude increases gradually as CO2 column thickness increases from 0 to 8 m; maximum reflection amplitude at a CO2 thickness of about 8 m (tuning thickness); substitution of water by CO2 reduces Vp by up to 30%",
+   "value_numeric": 8,
+   "units": "m (tuning thickness); % (Vp reduction)",
+   "context": "Tuned thin-layer amplitude interpretation at Sleipner: convolutional seismic modeling of CO2 layers trapped beneath intra-reservoir mudstones shows reflection amplitude (negative, bright-spot polarity) grows with layer thickness up to ~8 m tuning thickness. The amplitude brightening mechanism is the more strongly negative mudstone/CO2-sand impedance contrast, underpinned by up to 30% Vp reduction on water-to-CO2 substitution.",
+   "quote": "Simple convolutional seismic modelling has shown that as the thickness of the CO2 column increases from 0 to 8 m, a gradual increase of the (negative) amplitude is observed (Arts et al., 2004b). Maximum reflection amplitude corresponds to a CO2 thickness of about 8 m, the so-called 'tuning thickness'.",
+   "quote_location": "Published pages 68-69 (sentence spans the page break), section 'Seismic monitoring of the CO2 plume'; the Vp statement 'Substitution of water by CO2 induces a reduction in Vp of up to 30%, even for moderate saturations (Eiken et al., 2000; Arts et al., 2004a).' is on page 67",
+   "vintage_or_years": "Baseline 1994; repeats 1999, 2001, 2002, 2004, 2006 (2.30, 4.20, 4.97, 6.84, 8.4 Mt CO2)",
+   "citation": {
+    "authors": "R.J. Arts, A. Chadwick, O. Eiken, S. Thibeau, S. Nooner",
+    "year": 2008,
+    "title": "Ten years' experience of monitoring CO2 injection in the Utsira Sand at Sleipner, offshore Norway",
+    "venue": "First Break",
+    "volume_pages": "26(1), 65-72 (pages from the published PDF; Crossref record did not list pages)",
+    "doi_as_displayed": "10.3997/1365-2397.26.1115.27807"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://people.uncw.edu/nooners/Nooner/Publications_files/fbjan08_05.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works?query.bibliographic=Ten+years+experience+of+monitoring+CO2+injection+in+the+Utsira+Sand+at+Sleipner+First+Break+Arts&rows=5 (Crossref query API record with DOI 10.3997/1365-2397.26.1115.27807)"
+   }
+  },
+  {
+   "observable": "plume_layer_count",
+   "value_text": "up to nine individual CO2 layers",
+   "value_numeric": 9,
+   "units": "layers (count)",
+   "context": "Number of discrete CO2 layers identified within the Sleipner plume on time-lapse 3D seismic data (layers trapped beneath thin intra-reservoir mudstones), as stated in the section analysing the topmost layer.",
+   "quote": "Although up to nine individual CO2 layers have been identified in the plume (Chadwick et al. 2004), from the viewpoint of determining medium to long term storage site performance, understanding the topmost layer is of paramount importance.",
+   "quote_location": "Page 4, opening sentence of section 'Analysis of the topmost CO2 layer'",
+   "vintage_or_years": "Time-lapse 3D seismic surveys 1994 (baseline) to 2006",
+   "citation": {
+    "authors": "R. A. Chadwick, D. J. Noy",
+    "year": 2010,
+    "title": "History-matching flow simulations and time-lapse seismic data from the Sleipner CO2 plume",
+    "venue": "Geological Society, London, Petroleum Geology Conference Series (Petroleum Geology: From Mature Basins to New Frontiers - Proceedings of the 7th Petroleum Geology Conference)",
+    "volume_pages": "Vol. 7, pp. 1171-1182",
+    "doi_as_displayed": "10.1144/0071171"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "http://nora.nerc.ac.uk/id/eprint/12994/1/ChadwickNoy_FINAL.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1144/0071171 (also NORA record http://nora.nerc.ac.uk/id/eprint/12994/)"
+   }
+  },
+  {
+   "observable": "plume_vertical_extent_and_lateral_axes",
+   "value_text": "around 200 m in height; by 2006 long axis 3.6 km, short axis around 1 km; discrete layers of CO2, each up to a few metres thick",
+   "value_numeric": 200,
+   "units": "m (height); km (lateral axes)",
+   "context": "Total vertical extent of the imaged CO2 plume in the Utsira Sand and its elliptical lateral dimensions by the 2006 survey, with typical thickness of the individual reflective CO2 layers; from the overview of the time-lapse 3D seismic datasets.",
+   "quote": "The time-lapse seismic data clearly image the progressive development of the CO2 plume, around 200 m in height and elliptical in plan view (Fig. 2). By 2006 the NNE-trending long axis of the plume spanned 3.6 km with a short axis of around 1 km. The plume forms a prominent multi-tier feature comprising a number of bright sub-horizontal reflections, interpreted as arising from discrete layers of CO2, each up to a few metres thick, and mostly accumulating beneath the intra-reservoir mudstones (Fig. 1b).",
+   "quote_location": "Page 2, paragraph following Figure 1",
+   "vintage_or_years": "2006 survey vintage",
+   "citation": {
+    "authors": "R. A. Chadwick, D. J. Noy",
+    "year": 2010,
+    "title": "History-matching flow simulations and time-lapse seismic data from the Sleipner CO2 plume",
+    "venue": "Geological Society, London, Petroleum Geology Conference Series (Petroleum Geology: From Mature Basins to New Frontiers - Proceedings of the 7th Petroleum Geology Conference)",
+    "volume_pages": "Vol. 7, pp. 1171-1182",
+    "doi_as_displayed": "10.1144/0071171"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "http://nora.nerc.ac.uk/id/eprint/12994/1/ChadwickNoy_FINAL.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1144/0071171 (also NORA record http://nora.nerc.ac.uk/id/eprint/12994/)"
+   }
+  },
+  {
+   "observable": "injected_mass_at_seismic_vintages",
+   "value_text": "1999: cumulative 2.35 Mt; 2001: 4.26 Mt; 2002: 4.97 Mt; 2004: 6.84 Mt; 2006: 8.4 Mt",
+   "value_range": "2.35-8.4 Mt across the 1999-2006 surveys",
+   "units": "Mt (million tonnes CO2, cumulative)",
+   "context": "Cumulative injected CO2 mass at each time-lapse 3D seismic survey vintage at Sleipner, listed in the introductory description of the datasets analysed.",
+   "quote": "This paper describes analysis of the time-lapse 3D seismic datasets acquired up to 2006, comprising the 1994 (baseline), 1999 (cumulative 2.35 Mt of CO2 injected), 2001 (cumulative 4.26 Mt injected), 2002 (cumulative 4.97 Mt injected), 2004 (cumulative 6.84 Mt injected) and 2006 (cumulative 8.4 Mt injected) surveys.",
+   "quote_location": "Page 2, second paragraph (introduction)",
+   "vintage_or_years": "Survey vintages 1994, 1999, 2001, 2002, 2004, 2006",
+   "citation": {
+    "authors": "R. A. Chadwick, D. J. Noy",
+    "year": 2010,
+    "title": "History-matching flow simulations and time-lapse seismic data from the Sleipner CO2 plume",
+    "venue": "Geological Society, London, Petroleum Geology Conference Series (Petroleum Geology: From Mature Basins to New Frontiers - Proceedings of the 7th Petroleum Geology Conference)",
+    "volume_pages": "Vol. 7, pp. 1171-1182",
+    "doi_as_displayed": "10.1144/0071171"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "http://nora.nerc.ac.uk/id/eprint/12994/1/ChadwickNoy_FINAL.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1144/0071171 (also NORA record http://nora.nerc.ac.uk/id/eprint/12994/)"
+   }
+  },
+  {
+   "observable": "mapped_reflective_horizon_count",
+   "value_text": "Nine reflective horizons",
+   "value_numeric": 9,
+   "units": "horizons (count)",
+   "context": "Number of reflective horizons (CO2 layers) mapped within the Utsira reservoir on six time-lapse seismic surveys acquired 1999-2008; independent confirmation of the nine-layer plume structure.",
+   "quote": "Nine reflective horizons within the reservoir have been mapped on six surveys acquired between 1999 and 2008.",
+   "quote_location": "Abstract (third sentence), as recorded in the Crossref metadata record",
+   "vintage_or_years": "Six surveys acquired between 1999 and 2008",
+   "citation": {
+    "authors": "F. C. Boait, N. J. White, M. J. Bickle, R. A. Chadwick, J. A. Neufeld, H. E. Huppert",
+    "year": 2012,
+    "title": "Spatial and temporal evolution of injected CO2 at the Sleipner Field, North Sea",
+    "venue": "Journal of Geophysical Research: Solid Earth",
+    "volume_pages": "Vol. 117, Issue B3 (article 2011JB008603)",
+    "doi_as_displayed": "10.1029/2011jb008603"
+   },
+   "verification": {
+    "status": "verified-abstract-only",
+    "source_url_fetched": "https://api.crossref.org/works/10.1029/2011JB008603",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1029/2011JB008603"
+   }
+  },
+  {
+   "observable": "layer_thickness_typical_and_plume_height",
+   "value_text": "thin (mostly < 8 m thick) layers; plume roughly 200 m high; major axis about 4500 m by 2010",
+   "value_range": "mostly < 8 m (individual layer thickness)",
+   "units": "m",
+   "context": "Typical thickness of the individual CO2 layers interpreted as tuned wavelets on 4D seismic, the total vertical extent of the plume in cross-section, and the plume major axis at the 2010 vintage; from the 4D seismic imaging-in-the-reservoir section of the Sleipner monitoring chapter.",
+   "quote": "In cross-section the CO2 plume is seen to be roughly 200 m high and imaged as a number of bright sub-horizontal reflections within the reservoir, growing with time. These are interpreted as tuned wavelets arising from thin (mostly < 8 m thick) layers of CO2 trapped beneath the intra-reservoir mudstones and the reservoir caprock. The plume is elliptical in plan, with a major axis increasing to about 4500 m by 2010, accompanied by development of a prominent northerly extension since 2004.",
+   "quote_location": "Page 8 of the author manuscript, section 10.4.1 '4D seismic', subsection 'Imaging in the reservoir'",
+   "vintage_or_years": "Time-lapse surveys 1994-2010 (major axis value refers to 2010)",
+   "citation": {
+    "authors": "R. A. Chadwick, O. Eiken (NORA record and manuscript title page; Crossref record lists R.A. Chadwick)",
+    "year": 2013,
+    "title": "Offshore CO2 storage: Sleipner natural gas field beneath the North Sea",
+    "venue": "Geological Storage of Carbon Dioxide (CO2): geoscience, technologies, environmental aspects and legal frameworks (Woodhead Publishing/Elsevier), book chapter",
+    "volume_pages": "pp. 227-253",
+    "doi_as_displayed": "10.1533/9780857097279.3.227"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "http://nora.nerc.ac.uk/508611/1/Sleipner_Chapter_V5_withFigs_singlespace.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1533/9780857097279.3.227 (also NORA record http://nora.nerc.ac.uk/id/eprint/508611/)"
+   }
+  },
+  {
+   "observable": "injected_mass_late_2011",
+   "value_text": "over 13 Mt",
+   "value_numeric": 13,
+   "units": "Mt (million tonnes CO2, cumulative)",
+   "context": "Cumulative CO2 mass stored at Sleipner by late 2011, injected at a roughly uniform rate of about 1 Mt per year since 1996; stated in the background section (and abstract) of the Sleipner monitoring chapter.",
+   "quote": "Since 1996 CO2 has been injected at a relatively uniform rate of around one million tonnes (Mt) per year, with about ten more years of gas production anticipated (Figure 10.2). By late 2011 over 13 Mt of CO2 had been securely stored.",
+   "quote_location": "Page 2 of the author manuscript, section 10.2 'Background' (same statement also appears in the Abstract on page 1)",
+   "vintage_or_years": "late 2011",
+   "citation": {
+    "authors": "R. A. Chadwick, O. Eiken (NORA record and manuscript title page; Crossref record lists R.A. Chadwick)",
+    "year": 2013,
+    "title": "Offshore CO2 storage: Sleipner natural gas field beneath the North Sea",
+    "venue": "Geological Storage of Carbon Dioxide (CO2): geoscience, technologies, environmental aspects and legal frameworks (Woodhead Publishing/Elsevier), book chapter",
+    "volume_pages": "pp. 227-253",
+    "doi_as_displayed": "10.1533/9780857097279.3.227"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "http://nora.nerc.ac.uk/508611/1/Sleipner_Chapter_V5_withFigs_singlespace.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1533/9780857097279.3.227 (also NORA record http://nora.nerc.ac.uk/id/eprint/508611/)"
+   }
+  },
+  {
+   "observable": "co2_mass_detection_threshold_top_utsira",
+   "value_text": "pore volumes greater than about 3000 m3 ... a CO2 mass detection threshold of around 2100 tonnes",
+   "value_numeric": 2100,
+   "units": "tonnes CO2 (pore volume in m3)",
+   "context": "Statistical (wavelet de-noising) detectability analysis of time-lapse 3D seismic difference data (1999 monitor minus 1994 baseline) at the top of the Utsira reservoir at Sleipner; threshold assumes full CO2 saturation and CO2 density ~700 kg/m3 at top Utsira Sand",
+   "quote": "Using a tuning relationship to convert reflectivity to layer thickness, preliminary analysis indicates that, at the top of the Utsira reservoir, CO2 accumulations with pore volumes greater than about 3000 m3 should be robustly detectable for layer thicknesses greater than one metre, which will generally be the case. Making the conservative assumption of full CO2 saturation, this pore volume corresponds to a CO2 mass detection threshold of around 2100 tonnes.",
+   "quote_location": "Abstract, p. 4224 (restated in Section 4.1, p. 4236: \"a pore-volume of 3000 m3 equates to a CO2 mass of around 2100 tonnes\")",
+   "vintage_or_years": "1994 baseline vs 1999 repeat survey",
+   "citation": {
+    "authors": "R. Andrew Chadwick, Benjamin P. Marchant, Gareth A. Williams",
+    "year": 2014,
+    "title": "CO2 storage monitoring: leakage detection and measurement in subsurface volumes from 3D seismic data at Sleipner",
+    "venue": "Energy Procedia (GHGT-12)",
+    "volume_pages": "63, 4224-4239",
+    "doi_as_displayed": "10.1016/j.egypro.2014.11.458"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/509240/1/CO2-storage-monitoring-leakage-detection-and-measurement-in-subsurface-volumes-from-3D-seismic-data-at-Sleipner_2014_Energy-Procedia.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1016/j.egypro.2014.11.458 (also NORA record https://nora.nerc.ac.uk/id/eprint/509240/)"
+   }
+  },
+  {
+   "observable": "min_detectable_co2_layer_thickness",
+   "value_text": "Very thin layers (< 0.5 m) are difficult to detect ... layers > 2 m thick are highly detectable",
+   "value_range": "0.5 - 2 m (area-dependent transition); > 1 m robustly detectable for pore volumes above about 3000 m3",
+   "units": "metres (CO2 layer thickness)",
+   "context": "Detection-probability tests on synthetic circular CO2 accumulations superimposed on real Sleipner 1999-1994 difference-data noise at top Utsira Sand; reflection amplitude scaled to layer thickness via tuning relationship",
+   "quote": "Very thin layers (< 0.5 m) are difficult to detect irrespective of area (due to their low reflection amplitude) whereas layers > 2 m thick are highly detectable irrespective of area (due to their higher reflection amplitude). For layers between 0.5 and 2 m thick detectability depends on area, so large but thin layers might be detectable.",
+   "quote_location": "Section 4.1 \"Top Utsira Sand\", p. 4235 (discussion of Fig. 11b)",
+   "vintage_or_years": "1994 baseline vs 1999 repeat survey",
+   "citation": {
+    "authors": "R. Andrew Chadwick, Benjamin P. Marchant, Gareth A. Williams",
+    "year": 2014,
+    "title": "CO2 storage monitoring: leakage detection and measurement in subsurface volumes from 3D seismic data at Sleipner",
+    "venue": "Energy Procedia (GHGT-12)",
+    "volume_pages": "63, 4224-4239",
+    "doi_as_displayed": "10.1016/j.egypro.2014.11.458"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/509240/1/CO2-storage-monitoring-leakage-detection-and-measurement-in-subsurface-volumes-from-3D-seismic-data-at-Sleipner_2014_Energy-Procedia.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1016/j.egypro.2014.11.458 (also NORA record https://nora.nerc.ac.uk/id/eprint/509240/)"
+   }
+  },
+  {
+   "observable": "co2_mass_detection_threshold_overburden",
+   "value_text": "around 950 tonnes of CO2 at 590 m depth, and to around 315 tonnes at 490 m depth",
+   "units": "tonnes CO2",
+   "context": "Detection thresholds for hypothetical leaked CO2 accumulations within the Sleipner overburden, from time-slice amplitude-difference analysis of the 1999-1994 data; gaseous-phase CO2 is more reflective and less dense at shallower depth (CO2 density ~211 kg/m3 at 590 m, ~143 kg/m3 at 490 m), assuming full saturation",
+   "quote": "Our preliminary analysis indicates that the detection threshold falls to around 950 tonnes of CO2 at 590 m depth, and to around 315 tonnes at 490 m depth, where repeatability noise levels are particularly low.",
+   "quote_location": "Abstract, p. 4224 (restated in Section 4.2, p. 4237: \"the above pore-volumes convert to CO2 masses of 950 tonnes at 590 m and only 315 tonnes at 490 m\")",
+   "vintage_or_years": "1994 baseline vs 1999 repeat survey",
+   "citation": {
+    "authors": "R. Andrew Chadwick, Benjamin P. Marchant, Gareth A. Williams",
+    "year": 2014,
+    "title": "CO2 storage monitoring: leakage detection and measurement in subsurface volumes from 3D seismic data at Sleipner",
+    "venue": "Energy Procedia (GHGT-12)",
+    "volume_pages": "63, 4224-4239",
+    "doi_as_displayed": "10.1016/j.egypro.2014.11.458"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/509240/1/CO2-storage-monitoring-leakage-detection-and-measurement-in-subsurface-volumes-from-3D-seismic-data-at-Sleipner_2014_Energy-Procedia.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1016/j.egypro.2014.11.458 (also NORA record https://nora.nerc.ac.uk/id/eprint/509240/)"
+   }
+  },
+  {
+   "observable": "min_detectable_co2_mass_favourable_conditions",
+   "value_text": "accumulations of CO2 as small as 500 tonnes may be detectable under favourable conditions",
+   "value_numeric": 500,
+   "units": "tonnes CO2",
+   "context": "Early detection-capability assessment based on the 1999-1994 time-lapse difference data around the topmost CO2 layer of the Sleipner plume; the 500-tonne figure refers to shallow gaseous-phase CO2 (companion text: accumulations larger than about 4000 m3 discriminable from repeatability noise peaks, equal to about 2000 tonnes at top reservoir at ~500 kg/m3, but less than 600 tonnes at 500 m depth)",
+   "quote": "Analysis of the datasets suggests that accumulations of CO2 as small as 500 tonnes may be detectable under favourable conditions, providing a basis for setting leakage criteria. [Section 2.3:] Preliminary analysis suggests that accumulations larger than about 4000 m3 should fulfil this criterion. This corresponds to about 2000 tonnes of CO2 at the top of the reservoir where CO2 has a density of about 500 kgm-3, but less than 600 tonnes at 500 m depth, where the density is considerably lower.",
+   "quote_location": "Abstract (manuscript p. 1) and Section 2.3 \"Detecting migration from the storage reservoir\" (manuscript p. 6)",
+   "vintage_or_years": "1994 baseline; repeat surveys 1999, 2001, 2002 (detection analysis on 1999-1994 difference)",
+   "citation": {
+    "authors": "Andy Chadwick, Rob Arts, Ola Eiken, Paul Williamson, Gareth Williams",
+    "year": 2006,
+    "title": "Geophysical monitoring of the CO2 plume at Sleipner, North Sea: an outline review",
+    "venue": "In: Lombardi, S., Altunina, L.K., Beaubien, S.E. (eds) Advances in the Geological Storage of Carbon Dioxide, NATO Science Series IV, Springer, Dordrecht",
+    "volume_pages": "pp. 303-314",
+    "doi_as_displayed": ""
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/1480/1/Tomsk_summary_paper_V2a.pdf (author-deposited manuscript)",
+    "metadata_verified_against": "https://nora.nerc.ac.uk/id/eprint/1480/ (NORA repository record; no DOI displayed)"
+   }
+  },
+  {
+   "observable": "nrms_sleipner_1994_vs_2001_and_2006",
+   "value_text": "The average value of NRMS(b,m01) is 0.45, and that of NRMS(b,m06) is 0.53.",
+   "units": "NRMS (dimensionless fraction; x100 = percent, i.e. 45% and 53%)",
+   "context": "Average normalized RMS repeatability computed on the Sleipner time-lapse field data before applying the authors' convolutional-autoencoder repeatability enhancement; b = 1994 baseline, m01 = 2001 monitor, m06 = 2006 monitor",
+   "quote": "The 1994 seismic data are baseline data (b) that were acquired before CO2 injection, and the 2001 and 2006 seismic data are monitoring data (m01 and m06, respectively). ... The NRMS values before applying the trained model are not stable but vary significantly based on location. The average value of NRMS(b,m01) is 0.45, and that of NRMS(b,m06) is 0.53.",
+   "quote_location": "Section 3.2 \"Sleipner time-lapse seismic data\" (discussion preceding Fig. 19)",
+   "vintage_or_years": "1994 baseline vs 2001 and 2006 monitor surveys",
+   "citation": {
+    "authors": "Hyunggu Jun, Yongchae Cho",
+    "year": 2022,
+    "title": "Repeatability enhancement of time-lapse seismic data via a convolutional autoencoder",
+    "venue": "Geophysical Journal International",
+    "volume_pages": "228(2), 1150-1170",
+    "doi_as_displayed": "10.1093/gji/ggab397"
+   },
+   "verification": {
+    "status": "verified-full-text",
+    "source_url_fetched": "https://academic.oup.com/gji/article/228/2/1150/6378900",
+    "metadata_verified_against": "https://academic.oup.com/gji/article/228/2/1150/6378900 (Oxford University Press publisher page, DOI displayed as https://doi.org/10.1093/gji/ggab397)"
+   }
+  },
+  {
+   "observable": "nrms_sleipner_1994_vs_1999_cross_equalization",
+   "value_text": "a normalized root mean square (NRMS) value of 0.6508 ... to a more satisfactory level of 0.5581",
+   "units": "NRMS (dimensionless fraction; x100 = percent, i.e. ~65% before and ~56% after cross-equalization)",
+   "context": "NRMS repeatability of Sleipner post-stack 4D data (1994 baseline vs 1999 monitor, downloaded from CO2 DataShare 2019 benchmark) before and after cross-equalization processing in a 4D inversion workflow",
+   "quote": "Through the cross-equalization process, it was observed that the initial data repeatability was low, indicated by a normalized root mean square (NRMS) value of 0.6508. However, significant improvement was achieved, bringing the NRMS value to a more satisfactory level of 0.5581.",
+   "quote_location": "Abstract (the abstract also states the data are 3D post-stack seismic from 1994 baseline and monitoring data collected in 1999; data-source sentence: \"The data were downloaded from https://co2datashare.org/dataset/sleipner664/2019-benchmark-model\")",
+   "vintage_or_years": "1994 baseline vs 1999 monitor survey",
+   "citation": {
+    "authors": "A.P. Singh, S.P. Maurya, R. Kant, K.H. Singh, R. Singh, M.K. Srivastava, G. Hema, N. Verma",
+    "year": 2025,
+    "title": "Implementing 4D seismic inversion based on Linear Programming techniques for CO2 monitoring at the Sleipner field CCS site in the North Sea, Norway",
+    "venue": "Acta Geophysica",
+    "volume_pages": "73, 271-293",
+    "doi_as_displayed": "10.1007/s11600-024-01376-6"
+   },
+   "verification": {
+    "status": "verified-abstract-only",
+    "source_url_fetched": "https://link.springer.com/article/10.1007/s11600-024-01376-6",
+    "metadata_verified_against": "https://link.springer.com/article/10.1007/s11600-024-01376-6 (Springer publisher page, DOI displayed as https://doi.org/10.1007/s11600-024-01376-6; article body is paywalled, NRMS values appear in the freely visible abstract)"
+   }
+  },
+  {
+   "observable": "pushdown_total_beneath_plume_1999_ms",
+   "value_text": "time-lags in excess of 20 ms widely observed beneath the central parts of the plume and locally in excess of 40 ms",
+   "value_range": ">20 ms widely; locally >40 ms",
+   "units": "ms (two-way travel-time lag)",
+   "context": "Total velocity pushdown of reflections beneath the whole CO2 plume (Base Utsira Sand and sub-plume reflection window), 1999 monitor survey vs 1994 baseline (2.35 Mt CO2 injected), mapped both by manual interpretation of the Base Utsira Sand and by trace-by-trace cross-correlation of sub-plume reflections",
+   "quote": "Irrespective of the method of derivation, the pushdown anomaly is elliptical in plan, with time-lags in excess of 20 ms widely observed beneath the central parts of the plume and locally in excess of 40 ms.",
+   "quote_location": "'Velocity Pushdown' section, p. 5 of the NORA accepted-manuscript PDF (published version: Geological Society, London, Memoirs 29, pp. 311-320, Fig. 11)",
+   "vintage_or_years": "1999 vs 1994 baseline",
+   "citation": {
+    "authors": "R.A. Chadwick, R. Arts, O. Eiken, G.A. Kirby, E. Lindeberg, P. Zweigel",
+    "year": 2004,
+    "title": "4D Seismic Imaging of an Injected C02 Plume at the Sleipner Field, Central North Sea",
+    "venue": "Geological Society, London, Memoirs",
+    "volume_pages": "29, 311-320",
+    "doi_as_displayed": "10.1144/gsl.mem.2004.029.01.29"
+   },
+   "verification": {
+    "source_url_fetched": "http://nora.nerc.ac.uk/id/eprint/7003/1/Chadwick_et_al_Sleipner_plume_2004.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1144/GSL.MEM.2004.029.01.29",
+    "status": "verified-full-text"
+   }
+  },
+  {
+   "observable": "pushdown_chimney_interval_1999_ms",
+   "value_text": "a total pushdown of 22 ms develops over an estimated 60 m section of reservoir sand",
+   "value_numeric": 22,
+   "units": "ms (over an estimated 60 m reservoir interval)",
+   "context": "Pushdown accrued within/around the vertical CO2 'chimney' in the upper part of the plume on the 1999 survey; used to infer an interval seismic velocity of about 1450 m/s inside the chimney, consistent with Gassmann modelling for CO2 saturations 0.3-1.0",
+   "quote": "Around and within the CO2 chimney in the upper part of the plume (Fig. 7), a total pushdown of 22 ms develops over an estimated 60 m section of reservoir sand. This requires a seismic velocity of about 1450 ms-1 within the chimney, broadly consistent with Gassmann-derived values for CO2 saturations in the range 0.3 to 1.0 (Fig. 13).",
+   "quote_location": "p. 7 of the NORA accepted-manuscript PDF, paragraph following the 'Pushdown Factor' definition (published version: Geological Society, London, Memoirs 29, pp. 311-320)",
+   "vintage_or_years": "1999 vs 1994 baseline",
+   "citation": {
+    "authors": "R.A. Chadwick, R. Arts, O. Eiken, G.A. Kirby, E. Lindeberg, P. Zweigel",
+    "year": 2004,
+    "title": "4D Seismic Imaging of an Injected C02 Plume at the Sleipner Field, Central North Sea",
+    "venue": "Geological Society, London, Memoirs",
+    "volume_pages": "29, 311-320",
+    "doi_as_displayed": "10.1144/gsl.mem.2004.029.01.29"
+   },
+   "verification": {
+    "source_url_fetched": "http://nora.nerc.ac.uk/id/eprint/7003/1/Chadwick_et_al_Sleipner_plume_2004.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1144/GSL.MEM.2004.029.01.29",
+    "status": "verified-full-text"
+   }
+  },
+  {
+   "observable": "pushdown_factor_ms_per_net_metre_CO2",
+   "value_text": "from over 25 milliseconds per net metre of CO2 at very low saturations of CO2, to only 1 - 2 milliseconds per net metre of CO2 at high saturations",
+   "value_range": "1-2 ms/m (high saturation) to >25 ms/m (very low saturation)",
+   "units": "ms per net metre thickness of CO2",
+   "context": "Saturation dependence of the 'Pushdown Factor' (two-way time delay per net metre of CO2 column), derived from Gassmann fluid substitution for the Utsira Sand (Vp ~2050 m/s water-saturated dropping to ~1420 m/s fully CO2-saturated); the per-metre value relevant to converting plume thickness to pushdown",
+   "quote": "Thus the Pushdown Factor varies from over 25 milliseconds per net metre of CO2 at very low saturations of CO2, to only 1 - 2 milliseconds per net metre of CO2 at high saturations.",
+   "quote_location": "p. 7 of the NORA accepted-manuscript PDF, 'Velocity Pushdown' section discussion of the Pushdown Factor (published version: Geological Society, London, Memoirs 29, pp. 311-320)",
+   "vintage_or_years": "Model-derived for the 1999 plume analysis (1999 vs 1994)",
+   "citation": {
+    "authors": "R.A. Chadwick, R. Arts, O. Eiken, G.A. Kirby, E. Lindeberg, P. Zweigel",
+    "year": 2004,
+    "title": "4D Seismic Imaging of an Injected C02 Plume at the Sleipner Field, Central North Sea",
+    "venue": "Geological Society, London, Memoirs",
+    "volume_pages": "29, 311-320",
+    "doi_as_displayed": "10.1144/gsl.mem.2004.029.01.29"
+   },
+   "verification": {
+    "source_url_fetched": "http://nora.nerc.ac.uk/id/eprint/7003/1/Chadwick_et_al_Sleipner_plume_2004.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.1144/GSL.MEM.2004.029.01.29",
+    "status": "verified-full-text"
+   }
+  },
+  {
+   "observable": "pushdown_total_1994_to_1999_ms",
+   "value_text": "time shifts of more than 30 ms",
+   "value_numeric": 30,
+   "units": "ms (cross-correlation time shift, lower bound 'more than')",
+   "context": "Velocity pushdown (time shift) determined by cross-correlating seismic signals below the CO2 bubble between the 1994 pre-injection survey and the time-lapse surveys; the largest single-interval increment occurred between 1994 and 1999, and the authors equate it to a >90 m column of 100% CO2-saturated rock",
+   "quote": "The largest effect occurred from 1994 (pre-injection) to 1999 (the first time-lapse survey), with time shifts of more than 30 ms (Figure 7). This would correspond to a local 100% CO2 saturated rock column of more than 90 m.",
+   "quote_location": "First Break vol. 26 (January 2008), p. 69 (article starts p. 65), 'special topic: CO2 Sequestration', paragraph accompanying Figure 7",
+   "vintage_or_years": "1999 vs 1994 baseline",
+   "citation": {
+    "authors": "R.J. Arts, A. Chadwick, O. Eiken, S. Thibeau, S. Nooner",
+    "year": 2008,
+    "title": "Ten years' experience of monitoring CO2 injection in the Utsira Sand at Sleipner, offshore Norway",
+    "venue": "First Break",
+    "volume_pages": "26 (January 2008), 65-72 (quote on p. 69)",
+    "doi_as_displayed": "10.3997/1365-2397.26.1115.27807"
+   },
+   "verification": {
+    "source_url_fetched": "https://people.uncw.edu/nooners/Nooner/Publications_files/fbjan08_05.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works/10.3997/1365-2397.26.1115.27807",
+    "status": "verified-full-text"
+   }
+  },
+  {
+   "observable": "transit_time_increase_2001_vs_1994_ms",
+   "value_text": "up to about 40 ms",
+   "value_numeric": 40,
+   "units": "ms (increase in interval transit-time across the Utsira Sand)",
+   "context": "Measured 4D time-shifts across the whole Utsira Sand reservoir, 2001 monitor vs 1994 baseline (true injected mass 4.26 Mt CO2); residual acquisition-related time shifts at top Utsira averaged only -0.15 ms, and a 0.11 ms average pressure-related shift outside the plume footprint was subtracted",
+   "quote": "Taking the 1994 and 2001 datasets first, with a true CO2 injected mass of 4.26 Mtons in 2001, measured increases in interval transit-time (time-shifts) across the Utsira Sand range up to about 40 ms (Figure 6a).",
+   "quote_location": "'Real data application' section, p. 6 of the NORA accepted-manuscript PDF (published version: Geophysics 80(5), B153-B165, Figure 6a)",
+   "vintage_or_years": "2001 vs 1994 baseline",
+   "citation": {
+    "authors": "Peter Bergmann, Andrew Chadwick",
+    "year": 2015,
+    "title": "Volumetric bounds on subsurface fluid substitution using 4D seismic time shifts with an application at Sleipner, North Sea",
+    "venue": "Geophysics",
+    "volume_pages": "80, B153-B165",
+    "doi_as_displayed": "10.1190/geo2014-0591.1"
+   },
+   "verification": {
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/511668/1/Manuscript_GEO-2014-0591_v14_ForNORA.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works?query.bibliographic=Volumetric+bounds+on+subsurface+fluid+substitution+using+4D+seismic+time+shifts+Sleipner&rows=2",
+    "status": "verified-full-text"
+   }
+  },
+  {
+   "observable": "transit_time_increase_2006_vs_1994_ms",
+   "value_text": "in excess of 50 ms",
+   "value_numeric": 50,
+   "units": "ms (maximum change in transit-time across the Utsira Sand, lower bound 'in excess of')",
+   "context": "Maximum 4D transit-time change across the Utsira Sand reservoir, 2006 monitor vs 1994 baseline (true injected mass 8.4 Mt CO2); authors note greater uncertainty than the 2001 measurement due to increasing signal attenuation beneath the plume",
+   "quote": "The 2006 dataset (Figure 6b), corresponding to a true injected CO2 mass of 8.4 Mtons, shows maximum changes in transit-time in excess of 50 ms, albeit with greater uncertainty than for the 2001 data due to increasing signal attenuation beneath the plume.",
+   "quote_location": "'Real data application' section, p. 7 of the NORA accepted-manuscript PDF (published version: Geophysics 80(5), B153-B165, Figure 6b)",
+   "vintage_or_years": "2006 vs 1994 baseline",
+   "citation": {
+    "authors": "Peter Bergmann, Andrew Chadwick",
+    "year": 2015,
+    "title": "Volumetric bounds on subsurface fluid substitution using 4D seismic time shifts with an application at Sleipner, North Sea",
+    "venue": "Geophysics",
+    "volume_pages": "80, B153-B165",
+    "doi_as_displayed": "10.1190/geo2014-0591.1"
+   },
+   "verification": {
+    "source_url_fetched": "https://nora.nerc.ac.uk/id/eprint/511668/1/Manuscript_GEO-2014-0591_v14_ForNORA.pdf",
+    "metadata_verified_against": "https://api.crossref.org/works?query.bibliographic=Volumetric+bounds+on+subsurface+fluid+substitution+using+4D+seismic+time+shifts+Sleipner&rows=2",
+    "status": "verified-full-text"
+   }
+  }
+ ]
+}

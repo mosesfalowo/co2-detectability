@@ -1,0 +1,46 @@
+{
+ "_about": "results/transfer_1d2d.csv against the published-mode transfer part re-run with the current code (runs/transfer/published); same definitions as scripts/build_numbers.py",
+ "regenerated": {
+  "tr_cells": 24,
+  "tr_mean_dauc": 0.027181423611111127,
+  "tr_spearman": 0.9009367681498829,
+  "tr_worst_1d": 0.5939791666666666,
+  "tr_worst_2d": 0.877275,
+  "tr_dauc_excl1m": 0.006060515873015894,
+  "tr_call_disagree": 2,
+  "tr_disagree_cells": [
+   {
+    "thickness_m": 1.0,
+    "nrms_target": 20.0,
+    "detected_in": "2D"
+   },
+   {
+    "thickness_m": 3.0,
+    "nrms_target": 60.0,
+    "detected_in": "2D"
+   }
+  ]
+ },
+ "results_csv": {
+  "tr_cells": 24,
+  "tr_mean_dauc": 0.027181423611111127,
+  "tr_spearman": 0.9009367681498829,
+  "tr_worst_1d": 0.5939791666666666,
+  "tr_worst_2d": 0.877275,
+  "tr_dauc_excl1m": 0.006060515873015894,
+  "tr_call_disagree": 2,
+  "tr_disagree_cells": [
+   {
+    "thickness_m": 1.0,
+    "nrms_target": 20.0,
+    "detected_in": "2D"
+   },
+   {
+    "thickness_m": 3.0,
+    "nrms_target": 60.0,
+    "detected_in": "2D"
+   }
+  ]
+ },
+ "identical": true
+}

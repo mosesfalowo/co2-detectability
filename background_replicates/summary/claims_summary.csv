@@ -1,0 +1,115 @@
+id,run_set,n_earths,test,holds_fraction,holds_on_published,cnn_part
+A02,recal,50,"h_energy_10 at 1-m floor AND Voigt/Reuss NRMS-60 threshold ratio in [1.5, 2.5]",0.92,True,False
+A05,recal,50,"mass rises 10->60%, both minima at S=0.1, NRMS-10 minimum at the h=1 grid corner",0.8,True,False
+A06,recal,50,"energy part: at 30 and 45 Hz exceedances non-decreasing over NRMS 40/50/60 and above the 15-Hz count at 60; mean matched-minus-energy AUC at 15 Hz, NRMS 60 > 0",1.0,True,True
+A07,recal,50,"d_bg2_30 > 0, d_soft_30 < 0, consolidated host censored at NRMS 30 and 60",1.0,True,False
+A04,recal,50,non-CNN part: matched filter is the low end and energy the high end at NRMS 50 (30 Hz),0.98,True,True
+M56,recal,50,"extremes at (45 Hz, NRMS 10) and (15 Hz, NRMS 60)",0.98,True,False
+M17,recal,50,calibration medians within 1.0 point,1.0,True,False
+R05,recal,50,15-Hz medians below nominal (NRMS>=20) and 30/45-Hz medians above nominal (NRMS>=40),0.56,True,False
+R38,recal,50,,,,False
+R06,recal,50,"energy P_D at (30 Hz, NRMS 30, h=2, S=0.8) >= 0.9",0.9,True,False
+R07,recal,50,proxy: S=0.8 energy threshold non-decreasing with NRMS at all three frequencies (matched is non-monotone at 45 Hz even in the published run),0.98,True,True
+R76,recal,50,all 6 matched curves at NRMS 60 drop back,0.4,True,False
+R08,recal,50,"energy at floor at 10%, and 30-Hz energy/matched/generic thresholds non-decreasing in NRMS",0.56,True,True
+R39,recal,50,non-CNN part: generic template above matched at NRMS 60,1.0,True,True
+R09,recal,50,as A05,0.8,True,False
+R40,recal,50,mass minimum at S=0.1 in >= 49 of 54 (about 90%),1.0,True,False
+R41,recal,50,non-CNN part: matched mass below energy mass at NRMS 60,0.92,True,True
+R10,recal,50,"15 > 30 > 45 Hz energy threshold at NRMS 60 (paired, same earth)",1.0,True,False
+R11,recal,50,largest P_FA-0.01 increase at NRMS 60,0.74,True,False
+R12,recal,50,two widest non-censored bands are generic@50 then matched@60,0.4,True,False
+R25,recal,50,max shift <= 0.52 m,0.52,True,False
+TAB01,recal,50,,,,True
+F09-cap,recal,50,as R40,1.0,True,False
+R14,recal,50,non-CNN: at 15 Hz matched wins more >0.02 cells than energy at every NRMS; at 30 and 45 Hz energy wins more at NRMS 60 (not at NRMS 10),0.92,True,True
+R45,recal,50,energy part: >=95% of energy wins at NRMS>=40,0.98,True,True
+R47,recal,50,energy part: exceedances 15 < 30 < 45 Hz and P_D agrees in >= 90% of them,0.58,True,True
+R15,recal,50,"largest energy-minus-matched gap at 45 Hz NRMS 60 (any h, S) and static fraction grows 15->45 Hz",0.98,True,True
+R72,recal,50,"non-CNN: matched P_D at 30 Hz NRMS 60 S=0.8 stays in [0.7, 0.9) for h = 2-5 m",0.58,True,True
+R78,recal,50,CNN comparison in CNN table,,,True
+R16,recal,50,generic >= 2x matched and >= 2x energy at every NRMS (30 Hz),0.28,True,False
+R49,recal,50,generic beats matched AUC in <= 5% of 576 cells,0.84,True,False
+R19,recal,50,consolidated censored at 30 and 60,1.0,True,False
+R53,recal,50,consolidated AUC at h=2 within 2 SE (0.10) of 0.5 at both NRMS,0.7,True,False
+R54,recal,50,soft frame lowers threshold at both NRMS,1.0,True,False
+R27,recal,50,"NRMS-30 ranking: generic > bg x2 > 0 > matched, bg x0.5",0.98,True,False
+R58,recal,50,Voigt > Hill > Brie~0 and phase/spectrum shifts below the 30% band width,0.62,True,False
+R28,recal,50,NRMS 60: generic > Voigt > 0 and bg x2 censored,0.78,True,False
+R60,recal,50,"matched swap raises at 60, bg x0.5 lowers, sub-grid variants smaller than bg x0.5",0.76,True,False
+R20,recal,50,Voigt penalty larger in Utsira frame than soft frame,0.92,True,False
+R21,recal,50,factor <= 1.41 (energy+matched range only on earths),0.84,True,True
+R24,recal,50,as A04,0.98,True,True
+D15,recal,50,as A04,0.98,True,True
+D13,recal,50,Voigt adds at NRMS 60,1.0,True,False
+D02,recal,50,needs CNN; see CNN table,,,True
+D16,recal,50,needs CNN; see CNN table,,,True
+D05,recal,50,non-CNN part: frequency gain (15 vs 30 Hz) > repeatability gain (60 vs 30%) at 30 Hz,0.88,True,True
+C03,recal,50,frequency gain > repeatability gain and P_FA 0.01 raises threshold,0.88,True,False
+D-L49,recal,50,energy threshold non-decreasing in NRMS at each f and non-increasing in f at each NRMS,0.98,True,False
+D18,recal,50,matched reversal 30 vs 60,0.76,True,False
+D19,recal,50,bg x2 raises at 30 and censors at 60; consolidated censored at both,1.0,True,False
+D-L106,recal,50,Reuss ~ Brie lowest at both NRMS,0.96,True,False
+D-L109,recal,50,"bg x2 >= +1 m at 30%, bg x0.5 <= -1 m at 60%",1.0,True,False
+M-L405,recal,50,as D-L109,1.0,True,False
+C01,recal,50,floor at 10% and >3 m at 60%,1.0,True,False
+C04,recal,50,non-CNN: R14 test and generic threshold the highest of the classical detectors at every NRMS (30 Hz),0.92,True,True
+C-L26,recal,50,as A07,1.0,True,False
+C02,recal,50,as R21,0.84,True,True
+A02,pubscale,50,"h_energy_10 at 1-m floor AND Voigt/Reuss NRMS-60 threshold ratio in [1.5, 2.5]",0.68,True,False
+A05,pubscale,50,"mass rises 10->60%, both minima at S=0.1, NRMS-10 minimum at the h=1 grid corner",0.62,True,False
+A06,pubscale,50,"energy part: at 30 and 45 Hz exceedances non-decreasing over NRMS 40/50/60 and above the 15-Hz count at 60; mean matched-minus-energy AUC at 15 Hz, NRMS 60 > 0",1.0,True,True
+A07,pubscale,50,"d_bg2_30 > 0, d_soft_30 < 0, consolidated host censored at NRMS 30 and 60",1.0,True,False
+A04,pubscale,50,non-CNN part: matched filter is the low end and energy the high end at NRMS 50 (30 Hz),0.98,True,True
+M56,pubscale,50,"extremes at (45 Hz, NRMS 10) and (15 Hz, NRMS 60)",1.0,True,False
+M17,pubscale,50,calibration medians within 1.0 point,1.0,True,False
+R05,pubscale,50,15-Hz medians below nominal (NRMS>=20) and 30/45-Hz medians above nominal (NRMS>=40),0.56,True,False
+R38,pubscale,50,,,,False
+R06,pubscale,50,"energy P_D at (30 Hz, NRMS 30, h=2, S=0.8) >= 0.9",0.84,True,False
+R07,pubscale,50,proxy: S=0.8 energy threshold non-decreasing with NRMS at all three frequencies (matched is non-monotone at 45 Hz even in the published run),0.94,True,True
+R76,pubscale,50,all 6 matched curves at NRMS 60 drop back,0.58,True,False
+R08,pubscale,50,"energy at floor at 10%, and 30-Hz energy/matched/generic thresholds non-decreasing in NRMS",0.48,True,True
+R39,pubscale,50,non-CNN part: generic template above matched at NRMS 60,1.0,True,True
+R09,pubscale,50,as A05,0.62,True,False
+R40,pubscale,50,mass minimum at S=0.1 in >= 49 of 54 (about 90%),1.0,True,False
+R41,pubscale,50,non-CNN part: matched mass below energy mass at NRMS 60,0.94,True,True
+R10,pubscale,50,"15 > 30 > 45 Hz energy threshold at NRMS 60 (paired, same earth)",1.0,True,False
+R11,pubscale,50,largest P_FA-0.01 increase at NRMS 60,0.88,True,False
+R12,pubscale,50,two widest non-censored bands are generic@50 then matched@60,0.46,True,False
+R25,pubscale,50,max shift <= 0.52 m,0.7,True,False
+TAB01,pubscale,50,,,,True
+F09-cap,pubscale,50,as R40,1.0,True,False
+R14,pubscale,50,non-CNN: at 15 Hz matched wins more >0.02 cells than energy at every NRMS; at 30 and 45 Hz energy wins more at NRMS 60 (not at NRMS 10),0.94,True,True
+R45,pubscale,50,energy part: >=95% of energy wins at NRMS>=40,0.96,True,True
+R47,pubscale,50,energy part: exceedances 15 < 30 < 45 Hz and P_D agrees in >= 90% of them,0.52,True,True
+R15,pubscale,50,"largest energy-minus-matched gap at 45 Hz NRMS 60 (any h, S) and static fraction grows 15->45 Hz",0.9,True,True
+R72,pubscale,50,"non-CNN: matched P_D at 30 Hz NRMS 60 S=0.8 stays in [0.7, 0.9) for h = 2-5 m",0.68,True,True
+R78,pubscale,50,CNN comparison in CNN table,,,True
+R16,pubscale,50,generic >= 2x matched and >= 2x energy at every NRMS (30 Hz),0.2,True,False
+R49,pubscale,50,generic beats matched AUC in <= 5% of 576 cells,0.82,True,False
+R19,pubscale,50,consolidated censored at 30 and 60,1.0,True,False
+R53,pubscale,50,consolidated AUC at h=2 within 2 SE (0.10) of 0.5 at both NRMS,0.7,True,False
+R54,pubscale,50,soft frame lowers threshold at both NRMS,1.0,True,False
+R27,pubscale,50,"NRMS-30 ranking: generic > bg x2 > 0 > matched, bg x0.5",0.98,True,False
+R58,pubscale,50,Voigt > Hill > Brie~0 and phase/spectrum shifts below the 30% band width,0.76,True,False
+R28,pubscale,50,NRMS 60: generic > Voigt > 0 and bg x2 censored,0.56,True,False
+R60,pubscale,50,"matched swap raises at 60, bg x0.5 lowers, sub-grid variants smaller than bg x0.5",0.92,True,False
+R20,pubscale,50,Voigt penalty larger in Utsira frame than soft frame,0.96,True,False
+R21,pubscale,50,factor <= 1.41 (energy+matched range only on earths),0.84,True,True
+R24,pubscale,50,as A04,0.98,True,True
+D15,pubscale,50,as A04,0.98,True,True
+D13,pubscale,50,Voigt adds at NRMS 60,1.0,True,False
+D02,pubscale,50,needs CNN; see CNN table,,,True
+D16,pubscale,50,needs CNN; see CNN table,,,True
+D05,pubscale,50,non-CNN part: frequency gain (15 vs 30 Hz) > repeatability gain (60 vs 30%) at 30 Hz,0.84,True,True
+C03,pubscale,50,frequency gain > repeatability gain and P_FA 0.01 raises threshold,0.84,True,False
+D-L49,pubscale,50,energy threshold non-decreasing in NRMS at each f and non-increasing in f at each NRMS,0.94,True,False
+D18,pubscale,50,matched reversal 30 vs 60,0.92,True,False
+D19,pubscale,50,bg x2 raises at 30 and censors at 60; consolidated censored at both,1.0,True,False
+D-L106,pubscale,50,Reuss ~ Brie lowest at both NRMS,0.94,True,False
+D-L109,pubscale,50,"bg x2 >= +1 m at 30%, bg x0.5 <= -1 m at 60%",1.0,True,False
+M-L405,pubscale,50,as D-L109,1.0,True,False
+C01,pubscale,50,floor at 10% and >3 m at 60%,1.0,True,False
+C04,pubscale,50,non-CNN: R14 test and generic threshold the highest of the classical detectors at every NRMS (30 Hz),0.94,True,True
+C-L26,pubscale,50,as A07,1.0,True,False
+C02,pubscale,50,as R21,0.84,True,True

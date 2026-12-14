@@ -1,0 +1,57 @@
+id,claim,holds,min_fraction,published_outside_p10_p90,verdict_rule,verdict_recorded,agree
+A02,30 Hz energy floor at NRMS 10 to 4.5 m at 60; Voigt roughly doubles,rep0 A02 46/50,0.92,,holds_with_spread,holds_with_spread,True
+TAB01,"Table 1, 30 Hz",,,,numeric,holds_with_spread,
+A05/R09,"mass 25 to 253 kg/m2, both at the lowest saturation",rep0 A05_minima_S01 40/50; iid A05_minima_S01 22/30,0.7333333333333333,,fragile,fragile,True
+A06,30/45 Hz energy and CNN increasingly beat matched; 15 Hz matched keeps advantage,rep0 A06_energy 50/50; iid A06_energy 30/30; cnn C04_cnn_majority 8/10,0.8,,holds_with_spread,holds,False
+A07/C-L26,reflectivity and stiffness move the 30-Hz threshold; consolidated host suppresses,rep0 A07 50/50,1.0,,holds,holds,True
+A04/R24/D15,"NRMS 50, 30 Hz thresholds span 1.8-3.0 m, CNN interior",rep0 A04_matched_lt_energy_50 49/50; iid A04_matched_lt_energy_50 28/30; cnn A04_interior 8/10,0.8,True,holds_with_spread,holds_with_spread,True
+M19/M-L380/D-L132,disclosures: one draw per frequency; bands omit the background,,,,not_tested,"holds (accurate, now quantifiable)",
+M56,master scale 0.75-7.125,rep0 M56 49/50,0.98,,holds,holds_with_spread,False
+M17,calibration within 1.0 point,rep0 M17 50/50,1.0,,holds,holds,True
+M-L405/D-L109,background level is first order,rep0 M-L405 50/50,1.0,,holds,holds,True
+R05,"15-Hz medians below nominal, 30/45 Hz above",rep0 R05_signs 28/50; iid R05_signs 14/30,0.4666666666666667,,does_not_hold,does_not_hold (pattern); inference holds,True
+R37,overshoot farthest at 60% and 30 Hz,rep0 R37_at_30_60 16/50; iid R37_at_30_60 1/30,0.03333333333333333,,does_not_hold,does_not_hold,True
+R38,single-realization P10-P90 39-120%,,,,numeric,holds,
+R06,marginal 2-m cell just clears 0.9,rep0 R06_pd_ge_09 45/50; iid R06_pd_ge_09 27/30,0.9,,holds_with_spread,holds_with_spread (text already calls it fragile),True
+R07/F12-cap,frontier thickens with NRMS,rep0 R07 49/50,0.98,,holds,holds,True
+R76,all 6 matched curves drop back at NRMS 60,rep0 R76_all6 20/50; iid R76_all6 11/30,0.36666666666666664,,does_not_hold,does_not_hold (count); drop-back itself holds,True
+R08,thresholds rise with NRMS for every detector,rep0 R08_mono30 28/50; iid R08_mono30 21/30,0.56,,fragile,fragile,True
+R39,"NRMS 60: matched 6.0, CNN 3.1, generic 15.0",rep0 R39 50/50; cnn R39_cnn_lt_matched30 9/10,0.9,,holds_with_spread,holds_with_spread,True
+R40/F09-cap,mass minimum at S=0.1 in 51 of 54,rep0 R40_ge49 50/50; iid R40_ge49 30/30,1.0,,holds,holds,True
+R41,NRMS 60 mass: matched < CNN < energy,rep0 R41_matched_lt_energy 46/50; iid R41_matched_lt_energy 25/30; cnn R41 4/10,0.4,,does_not_hold,fragile,False
+R10,"energy threshold 10.0 > 4.5 > 2.7 m at 15/30/45 Hz, NRMS 60",rep0 R10_order 50/50; iid R10_order 30/30,1.0,True,holds_with_spread,holds (ordering); values with spread,False
+R11,P_FA 0.01 raises most at NRMS 60,rep0 R11_argmax60 38/50; iid R11_argmax60 21/30,0.7,,fragile,fragile (location); raise holds,True
+R12,widest bands generic@50 then matched@60,rep0 R12 20/50,0.4,,does_not_hold,does_not_hold (order); half-widths hold,True
+R13,CNN seed SD <= 0.14 m at 30 Hz,cnn R13_sd30_le_014 5/10,0.5,,fragile,fragile (3-seed SD has 2 df; not a background effect),True
+R25,"full-test shift <= 0.52 m, always inside band",rep0 R25 26/50; rep0 R25_all_inside_band 22/50,0.44,,does_not_hold,does_not_hold,True
+R14,"matched loses AUC advantage at 30 and 45 Hz, keeps it at 15 Hz",rep0 R14_nonCNN 46/50; iid R14_nonCNN 27/30,0.9,,holds_with_spread,holds_with_spread (30-Hz part is a near tie),True
+R45,226 energy wins; 366 of 372 at NRMS >= 40,rep0 R45_share95 49/50; iid R45_share95 26/30,0.8666666666666667,,holds_with_spread,holds_with_spread,True
+R47/R77,exceedances 2/90/134 by frequency,rep0 R47_order 50/50; iid R47_order 30/30,1.0,,holds,holds_with_spread,False
+R15/R80,largest gap at 45 Hz/NRMS 60,rep0 R15_argmax_45_60 49/50; iid R15_argmax_45_60 28/30,0.9333333333333333,,holds_with_spread,holds_with_spread,True
+R72,ordering at 30 Hz/60 not resolved; matched plateau 2-5 m,rep0 R72 29/50; cnn R72_cnn_lowest 9/10,0.58,,fragile,holds_with_spread,False
+R78,45 Hz CNN < matched; 15 Hz matched < CNN,cnn R78_45 10/10; cnn R78_15 9/10,0.9,,holds_with_spread,holds_with_spread (margins larger than published),True
+R16,"generic 2-8x matched, 2-5x energy",rep0 R16_ratio2 14/50; iid R16_ratio2 12/30,0.28,,does_not_hold,does_not_hold (ratios); 'weakest' holds,True
+R49,generic beats matched AUC in 12 of 576,rep0 R49_le29 42/50; iid R49_le29 25/30,0.8333333333333334,,holds_with_spread,holds_with_spread,True
+R17/R51/R81/R18,1D-2D transfer,,,,not_tested,not_tested,
+R19/SC10/D19,consolidated host censored,rep0 R19 50/50,1.0,,holds,holds,True
+R53,consolidated AUC within ~2 SE of chance,rep0 R53 35/50,0.7,,fragile,fragile (borderline at 30%),True
+R54,soft frame -0.21 / -1.75,rep0 R54 50/50,1.0,,holds,holds,True
+R27,"NRMS 30 ranking generic > bg x2 > 0 > matched, bg x0.5",rep0 R27 49/50,0.98,,holds,holds,True
+R57,matched and halved-background shifts are bounds (grid floor),rep0 R57_both_at_floor 9/50,0.18,,does_not_hold,does_not_hold,True
+R58/R59,Voigt > Hill > Brie; phase/spectrum shifts below band,rep0 R58 31/50,0.62,,fragile,fragile (band comparison); mixing order holds,True
+R28,"NRMS 60: generic +10.5, Voigt +4.8, bg x2 censors",rep0 R28 39/50,0.78,,fragile,fragile,True
+R60/R79/D18,matched swap raises at 60; bg x0.5 lowers,rep0 D18 38/50,0.76,,fragile,fragile,True
+R20,Voigt penalty Utsira > soft,rep0 R20 46/50,0.92,,holds_with_spread,holds_with_spread,True
+R21/C02/RC11/R61,within a factor of 1.41 on 11 observables,rep0 R21 42/50,0.84,,holds_with_spread,holds_with_spread,True
+D13,Voigt adds +4.8 m at NRMS 60,rep0 D13 50/50,1.0,,holds,holds_with_spread,False
+D02,30 Hz: repeatability gain > best detector change,cnn D02 10/10,1.0,,holds,holds,True
+D16,45 Hz: repeatability gain no longer exceeds detector change,cnn D16 10/10,1.0,,holds,holds_with_spread (small margin),False
+D05,"15 vs 30 Hz moves 4.5 to 10.0 m, more than either",rep0 D05_fgain_gt_repgain 44/50; iid D05_fgain_gt_repgain 26/30; cnn D05 9/10,0.8666666666666667,,holds_with_spread,holds_with_spread,True
+C03,halving frequency moved threshold more than halving NRMS; P_FA 0.01 raised it,rep0 C03_full 44/50; iid C03_full 26/30,0.8666666666666667,,holds_with_spread,holds_with_spread,True
+D-L49,undetected rim widens with NRMS and lower frequency,rep0 D-L49_mono 49/50; iid D-L49_mono 27/30,0.9,,holds_with_spread,holds_with_spread,True
+D-L80,field transition at or below the single-trace range at NRMS 50,rep0 DL80_span_upper_ge_2 50/50,1.0,,holds,holds,True
+D-L106,Reuss and Brie lowest,rep0 D-L106 48/50,0.96,,holds,holds,True
+C01,30 Hz floor to 4.5 m at NRMS 60,rep0 C01 50/50; iid C01 30/30,1.0,,holds,holds,True
+C04,"matched lost advantage at higher f, kept at 15 Hz; CNN often best; generic weakest",rep0 R14_nonCNN 46/50; iid R14_nonCNN 27/30; cnn C04_cnn_majority 8/10; rep0 R16_weakest30 50/50; iid R16_weakest30 30/30,0.8,,holds_with_spread,holds_with_spread,True
+SC02,every seed ran 30 epochs,,,,not_tested,not_tested (mostly),
+framing/figures,"I-L71, M-L177, M-L421, D07, D-L150, C-L6, S04, S05, SC06-SC09, F07, F10",,,,not_tested,not_tested,

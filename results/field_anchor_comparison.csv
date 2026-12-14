@@ -1,0 +1,12 @@
+observable,predicted,published_lo,published_hi,qualifier,units,source,status,predicted_hi
+vp_co2_sand_m_s,1405.928179171878,1464.0,1474.0,value,m/s,williams2012,verified-full-text,
+vp_reduction_pct,33.17275377856155,0.0,30.0,upper bound,%,arts2008,verified-full-text,
+ai_brine_sand_si,4323937.259111567,4200000.0,4200000.0,value,m/s kg/m3,williams2012,verified-full-text,
+ai_co2_sand_si,2749992.766164712,2850000.0,2850000.0,value,m/s kg/m3,williams2012,verified-full-text,
+ai_plume_over_virgin,0.6359927541431878,0.625,0.625,upper bound,-,chadwick2010tle,verified-full-text,
+tuning_thickness_m,9.0,7.5,8.0,value,m,chadwick2010tle; arts2008,verified-full-text,
+r_top_abs,0.22249930198954482,0.19148936170212766,0.19148936170212766,derived,-,williams2012 (derived from printed impedances),verified-full-text,
+min_detectable_thickness_m,1.8333333333333337,0.5,2.0,range,m,chadwick2014,verified-full-text,3.0
+pushdown_rate_ms_per_net_m,1.5942509123442383,1.0,2.0,range,ms per net m CO2,chadwick2004,verified-full-text,
+pushdown_over_60m_ms,28.31389620323367,22.0,22.0,value,ms,chadwick2004,verified-full-text,
+pushdown_over_90m_S1_ms,42.25619400958619,30.0,30.0,lower bound,ms,arts2008,verified-full-text,

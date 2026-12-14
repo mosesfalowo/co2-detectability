@@ -1,0 +1,8 @@
+quantity,value
+co2_density_kg_m3,683.4025737683004
+co2_bulk_modulus_pa,63691257.87145223
+brine_density_kg_m3,1018.79568282
+brine_bulk_modulus_pa,2517676092.7276564
+pressure_pa,10000000.0
+temperature_k,310.15
+salinity_weight_fraction,0.032
